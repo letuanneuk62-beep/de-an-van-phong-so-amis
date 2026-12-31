@@ -1,0 +1,1772 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đề án Chuyển đổi số Văn phòng số — MISA AMIS cho DN Tư vấn Kiểm định &amp; XD</title>
+  <meta name="description" content="Đề án Chuyển đổi số Văn phòng số &amp; Quản trị vận hành hợp nhất dành cho Doanh nghiệp Tư vấn Kiểm định &amp; Xây dựng Công trình trên nền tảng MISA AMIS (2026–2030).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lexend:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/demos.css">
+  <link rel="stylesheet" href="css/closing.css">
+</head>
+<body>
+
+  <!-- ================= TẦNG 1: ADAPTIVE TOPBAR ================= -->
+  <header class="topbar">
+    <a class="brand" href="#bia" aria-label="Về trang bìa">
+      <img class="w" src="assets/logos/misa-white.webp" alt="MISA">
+      <img class="c" src="assets/logos/misa-color.webp" alt="MISA">
+      <small>× Văn phòng số</small>
+    </a>
+
+    <nav class="chaps" aria-label="Các phần chính">
+      <a href="#bia" data-ch="c1" class="on">Mở đầu</a>
+      <a href="#misa-30-nam" data-ch="c2">Về MISA</a>
+      <a href="#boi-canh" data-ch="c3">Hiện tại</a>
+      <a href="#kien-truc" data-ch="c4">Giải pháp</a>
+      <a href="#ai-ava" data-ch="c5">AI AVA</a>
+      <a href="#trien-khai" data-ch="c6">Triển khai</a>
+      <a href="#cam-on" data-ch="c7">Kết luận</a>
+    </nav>
+
+    <div class="tb-right">
+      <button class="menu-btn" type="button" aria-label="Mở danh sách 19 trang">Các trang ☰</button>
+      <div class="tools">
+        <button class="tb-help" type="button" aria-label="Hướng dẫn xem đề án" title="Hướng dẫn (phím ?)">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.7M12 17h.01"/></svg>
+        </button>
+        <button class="tb-fs" type="button" aria-label="Xem toàn màn hình" title="Toàn màn hình (phím F)">
+          <svg class="ic i-ex" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+          <svg class="ic i-sh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>
+        </button>
+      </div>
+    </div>
+    <span class="progress"></span>
+  </header>
+
+  <!-- ================= TẦNG 2: THANH CHẤM TIẾN ĐỘ CẠNH PHẢI ================= -->
+  <nav class="dots" aria-label="Tiến độ 19 trang">
+    <span class="dots-n"><b>01</b>/19</span>
+    <div class="dots-rail">
+      <span class="dots-fill"></span>
+      <a href="#bia" class="on" data-t="01 · Bìa đề án"></a>
+      <a href="#ba-tieu-chi" data-t="02 · 3 tiêu chí chọn nền tảng"></a>
+      <a href="#muc-luc" class="toc" data-t="03 · Mục lục 6 phần"></a>
+
+      <a href="#misa-30-nam" class="ch" data-t="04 · 30+ năm MISA & Hệ sinh thái"></a>
+      <a href="#khach-hang" data-t="05 · Khách hàng tiêu biểu MISA"></a>
+      <a href="#cung-phan-khuc" data-t="06 · DN cùng phân khúc"></a>
+
+      <a href="#boi-canh" class="ch" data-t="07 · 8 Bộ phận × Đa gói thầu / Dự án"></a>
+      <a href="#hien-tai" data-t="08 · Điểm nóng: Dữ liệu rời rạc (Zalo)"></a>
+
+      <a href="#kien-truc" class="ch" data-t="09 · Kiến trúc 1 trục dữ liệu"></a>
+      <a href="#so-do-amis" data-t="10 · Sơ đồ vận hành với MISA AMIS"></a>
+      <a href="#uc-cong-viec" data-t="11 · Demo: AMIS Công việc"></a>
+      <a href="#uc-quy-trinh" data-t="12 · Demo: AMIS Quy trình"></a>
+      <a href="#uc-van-thu" data-t="13 · Demo: AMIS Văn thư"></a>
+
+      <a href="#ai-ava" class="ch" data-t="14 · Trợ lý AI MISA AVA"></a>
+      <a href="#so-sanh-base" data-t="15 · So sánh MISA AMIS & Base.vn"></a>
+
+      <a href="#trien-khai" class="ch" data-t="16 · 05 bước triển khai 30 ngày"></a>
+      <a href="#ban-trien-khai" data-t="17 · Ban triển khai 2 bên"></a>
+      <a href="#danh-muc-qt" data-t="18 · Bản đồ quy trình chuẩn ngành"></a>
+
+      <a href="#cam-on" data-t="19 · Trân trọng cảm ơn"></a>
+    </div>
+  </nav>
+
+  <!-- ================= TẦNG 3: THANH CHUYỂN TRANG DƯỚI ĐÁY ================= -->
+  <div class="pager" aria-label="Chuyển trang">
+    <button class="pg-prev" type="button" aria-label="Trang trước" title="Trang trước (←)">‹</button>
+    <span class="cnt">01 / 19</span>
+    <button class="pg-next" type="button" aria-label="Trang tiếp" title="Trang tiếp (→)">›</button>
+    <a class="pg-toc" href="#muc-luc">Mục lục</a>
+  </div>
+
+  <!-- ================= TẦNG 4: NGĂN KÉO MỤC LỤC TOÀN TRANG ================= -->
+  <div class="drawer" aria-hidden="true">
+    <div class="scrim"></div>
+    <nav aria-label="Danh sách đầy đủ 19 trang">
+      <div class="drawer-head">
+        <strong>Mục lục Đề án (19 trang)</strong>
+        <button class="close" type="button" aria-label="Đóng mục lục">×</button>
+      </div>
+
+      <h5>Mở đầu</h5>
+      <a href="#bia"><i>01</i> Bìa đề án Văn phòng số MISA AMIS</a>
+      <a href="#ba-tieu-chi"><i>02</i> 3 tiêu chí chọn nền tảng Văn phòng số thời AI</a>
+      <a href="#muc-luc"><i>03</i> Mục lục 6 phần của đề án</a>
+
+      <h5>Phần 01 · Về MISA AMIS</h5>
+      <a href="#misa-30-nam"><i>04</i> Hành trình 30+ năm MISA & Hệ sinh thái AMIS</a>
+      <a href="#khach-hang"><i>05</i> Khách hàng tiêu biểu của MISA</a>
+      <a href="#cung-phan-khuc"><i>06</i> Doanh nghiệp Tư vấn Kiểm định &amp; XD cùng phân khúc</a>
+
+      <h5>Phần 02 · Bối cảnh &amp; Điểm đau vận hành</h5>
+      <a href="#boi-canh"><i>07</i> 08 Bộ phận chuyên môn × Đa dự án / Gói thầu</a>
+      <a href="#hien-tai"><i>08</i> Điểm nóng: Dữ liệu rời rạc qua Zalo & bản giấy</a>
+
+      <h5>Phần 03 · Giải pháp Dữ liệu & 3 Demo</h5>
+      <a href="#kien-truc"><i>09</i> Một trục dữ liệu hợp nhất — Triển khai 2 giai đoạn</a>
+      <a href="#so-do-amis"><i>10</i> Sơ đồ vận hành một luồng với MISA AMIS</a>
+      <a href="#uc-cong-viec"><i>11</i> Demo Auto-Zoom: AMIS Công việc (9 gói thầu / dự án)</a>
+      <a href="#uc-quy-trinh"><i>12</i> Demo Auto-Zoom: AMIS Quy trình & WeSign</a>
+      <a href="#uc-van-thu"><i>13</i> Demo Auto-Zoom: AMIS Văn thư (VP Chính ↔ LAS-XD)</a>
+
+      <h5>Phần 04 · AI AVA & So sánh giải pháp</h5>
+      <a href="#ai-ava"><i>14</i> Trợ lý AI MISA AVA: Trước vs. Sau khi có dữ liệu</a>
+      <a href="#so-sanh-base"><i>15</i> Đối chiếu MISA AMIS &amp; Base.vn trên bài toán Kiểm định &amp; XD</a>
+
+      <h5>Phần 05 · Lộ trình triển khai & Đội ngũ</h5>
+      <a href="#trien-khai"><i>16</i> 05 bước đưa hệ thống vận hành thật trong 30 ngày</a>
+      <a href="#ban-trien-khai"><i>17</i> Ban triển khai dự án 2 bên</a>
+      <a href="#danh-muc-qt"><i>18</i> Bản đồ quy trình chuẩn ngành Tư vấn Kiểm định &amp; XD</a>
+
+      <h5>Phần 06 · Kết luận</h5>
+      <a href="#cam-on"><i>19</i> Trân trọng cảm ơn &amp; Bước tiếp theo</a>
+    </nav>
+  </div>
+
+  <!-- =========================================================================
+       NỘI DUNG 19 TRANG (<section class="board">) — XEN KẼ NỀN TỐI / SÁNG
+       ========================================================================= -->
+  <main>
+
+    <!-- 01 · BÌA CO-BRANDING + MINI-DASHBOARD DỰ ÁN KIỂM ĐỊNH & XÂY DỰNG -->
+    <section id="bia" class="board dark live" data-ch="c1">
+      <div class="bg-subtle" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="notch-in rv">
+          <img class="lg-misa" src="assets/logos/misa-color.webp" alt="MISA AMIS">
+          <span class="lg-x">×</span>
+          <span style="font-family:var(--f-head);font-weight:700;font-size:clamp(13px,1.4vw,16px);color:#f8fafc;letter-spacing:.02em">TƯ VẤN KIỂM ĐỊNH &amp; XD CÔNG TRÌNH</span>
+        </div>
+
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow rv"><span class="eb-n">01</span><span>Đề án Chuyển đổi số Văn phòng số 2026–2030</span></p>
+            <h1 class="rv">Kiểm soát <span class="g">đa gói thầu kiểm định &amp; XD</span>, duyệt 1 chạm &amp; công văn hợp nhất</h1>
+            <p class="lead rv">Mô hình chuẩn hóa cho <strong>Doanh nghiệp Tư vấn Kiểm định &amp; Xây dựng Công trình</strong> (60–65 nhân sự · VP Chính ↔ Phòng LAS-XD ↔ Hiện trường) trên nền tảng <strong>MISA AMIS</strong> — thay thế điều hành rời rạc qua Zalo, sẵn sàng dữ liệu cho AI.</p>
+            <div class="hero-cta rv">
+              <a class="btn-pri" href="#ba-tieu-chi">Khám phá đề án ↓</a>
+              <a class="btn-sec" href="#trien-khai">Xem lộ trình 30 ngày →</a>
+            </div>
+          </div>
+
+          <!-- Cột phải Bìa: Video Chủ tịch HĐQT MISA (Mặc định) & Chuyển nhanh Mini-Dashboard -->
+          <div class="hero-media rv">
+            <div class="hm-tabs" role="tablist">
+              <button class="hm-tab on" type="button" data-hm="0">▶ Thông điệp Chủ tịch MISA</button>
+              <button class="hm-tab" type="button" data-hm="1">📊 Dashboard Gói thầu &amp; LAS-XD</button>
+            </div>
+
+            <div class="hm-pane on" data-hm-pane="0">
+              <div class="chair-card">
+                <div class="chair-video">
+                  <iframe
+                    src="https://www.youtube.com/embed/zJTiLOfBoHE?si=zrCyXfBhL43P3JPY"
+                    title="Thông điệp từ Chủ tịch HĐQT Công ty Cổ phần MISA"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen></iframe>
+                </div>
+                <div class="chair-foot">
+                  <div>
+                    <strong>Ông Lữ Thành Long · Chủ tịch HĐQT MISA</strong>
+                    <small>Tầm nhìn Chuyển đổi số &amp; Ứng dụng AI thực chất cho Doanh nghiệp Việt</small>
+                  </div>
+                  <span class="chair-badge">Chủ tịch MISA</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hm-pane" data-hm-pane="1">
+              <div class="client-dash" aria-label="Mô phỏng Dashboard điều hành gói thầu kiểm định và xây dựng">
+                <div class="fd-bar">
+                  <div class="fd-title">
+                    <span class="fd-dots"><i></i><i></i><i></i></span>
+                    <span>AMIS Điều hành · Kiểm định &amp; XD</span>
+                  </div>
+                  <span class="fd-live"><i></i> Realtime</span>
+                </div>
+
+                <div class="fd-metrics">
+                  <div class="fd-m"><b>09</b><span>Gói thầu / Dự án</span></div>
+                  <div class="fd-m warn"><b>12</b><span>Tờ trình chờ duyệt</span></div>
+                  <div class="fd-m info"><b>04</b><span>Công văn đến mới</span></div>
+                </div>
+
+                <div class="fd-list">
+                  <div class="fd-row">
+                    <div class="fd-rtop"><strong>TVGS Nhà máy Công nghệ cao</strong><span class="fd-st ok">78% · Đúng tiến độ</span></div>
+                    <div class="fd-prog"><span style="width:78%"></span></div>
+                  </div>
+                  <div class="fd-row">
+                    <div class="fd-rtop"><strong>Kiểm định kết cấu TTTM</strong><span class="fd-st wait">64% · Chờ duyệt đề cương</span></div>
+                    <div class="fd-prog gold"><span style="width:64%"></span></div>
+                  </div>
+                  <div class="fd-row">
+                    <div class="fd-rtop"><strong>Thí nghiệm LAS-XD Cầu vượt</strong><span class="fd-st ok">52% · Đang thử mẫu</span></div>
+                    <div class="fd-prog"><span style="width:52%"></span></div>
+                  </div>
+                  <div class="fd-row">
+                    <div class="fd-rtop"><strong>Gia cố Nhà xưởng &amp; 5 gói khác</strong><span class="fd-st ok">91% · Sắp nghiệm thu</span></div>
+                    <div class="fd-prog"><span style="width:91%"></span></div>
+                  </div>
+                </div>
+
+                <div class="fd-foot">
+                  <span>VP Chính ↔ Phòng LAS-XD</span>
+                  <span>60 nhân sự · 8 bộ phận</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="swipe-hint">← Vuốt ngang để xem chỉ số →</p>
+        <div class="hero-kpis rv">
+          <div class="kpi-pill"><b>09</b><span>Gói thầu / Dự án kiểm soát realtime</span></div>
+          <div class="kpi-pill"><b>08</b><span>Bộ phận chuyên môn liên thông</span></div>
+          <div class="kpi-pill"><b>100%</b><span>Hồ sơ LAS-XD &amp; chứng thư lưu vết</span></div>
+          <div class="kpi-pill"><b>30 ngày</b><span>Lộ trình Go-live vận hành thật</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · 3 TIÊU CHÍ CỐT LÕI (BENTO GỌN CHỮ — QUY TẮC 90 GIÂY CEO) -->
+    <section id="ba-tieu-chi" class="board dark" data-ch="c1">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="eb-n">02</span><span>Mở đầu</span><span class="eb-sep">›</span><span>Tư duy chọn nền tảng</span></p>
+        <h2 class="rv">Quản trị thời AI: nền tảng cần đạt <span class="g">03 tiêu chí cốt lõi</span></h2>
+        <p class="lead rv">Ba nguyên tắc giúp Ban lãnh đạo Doanh nghiệp chọn đúng hệ thống dùng ổn định 5–10 năm, không phải đập đi làm lại.</p>
+
+        <p class="swipe-hint">← Vuốt ngang để xem 3 tiêu chí →</p>
+        <div class="crit-grid rv">
+          <article class="crit-card">
+            <div class="crit-top">
+              <span class="crit-kpi">1 Trục</span>
+              <span class="crit-ic" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+              </span>
+            </div>
+            <h3>Dữ liệu hợp nhất, không chắp vá</h3>
+            <p>Công việc, Quy trình, Văn thư &amp; Ký số chạy chung một trục; mở rộng Kế toán, HRM tự động liên thông.</p>
+            <div class="crit-note">→ Chấm dứt đứt gãy Zalo ↔ Excel</div>
+          </article>
+
+          <article class="crit-card">
+            <div class="crit-top">
+              <span class="crit-kpi">AI 24/7</span>
+              <span class="crit-ic" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg>
+              </span>
+            </div>
+            <h3>Dữ liệu sạch để AI trả lời thật</h3>
+            <p>Trợ lý AI AVA đọc trực tiếp tiến độ từng gói kiểm định, tờ trình và công văn để báo cáo tức thì cho Giám đốc.</p>
+            <div class="crit-note">→ Không phải chatbot trả lời chung chung</div>
+          </article>
+
+          <article class="crit-card">
+            <div class="crit-top">
+              <span class="crit-kpi">30 Ngày</span>
+              <span class="crit-ic" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+            </div>
+            <h3>Bảo mật quốc tế &amp; Go-live thật</h3>
+            <p>Chuẩn ISO 27001/27017 bảo vệ hồ sơ kiểm định, chứng thư LAS-XD, kèm đào tạo 1-1 trực tiếp cho quản lý nòng cốt.</p>
+            <div class="crit-note">→ Nhân sự dùng thật, không quay lại Zalo</div>
+          </article>
+        </div>
+
+        <div class="certs-bar rv">
+          <span>Bảo chứng tiêu chuẩn quốc tế &amp; quốc gia</span>
+          <div class="certs-logos">
+            <img src="assets/logos/certs/iso-27001.png" alt="ISO/IEC 27001">
+            <img src="assets/logos/certs/iso-27017.png" alt="ISO/IEC 27017">
+            <img src="assets/logos/certs/cmmi.png" alt="CMMI Level 3">
+            <img src="assets/logos/certs/csa.png" alt="CSA STAR">
+            <img src="assets/logos/certs/thqg.webp" alt="Thương hiệu Quốc gia Việt Nam">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · TẦNG 5: THẺ MỤC LỤC 6 PHẦN -->
+    <section id="muc-luc" class="board light" data-ch="c1">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="eb-n">03</span><span>Mở đầu</span><span class="eb-sep">›</span><span>Mục lục đề án</span></p>
+        <h2 class="rv">06 phần giải quyết trọn vẹn bài toán điều hành <span class="g">Tư vấn Kiểm định &amp; XD</span></h2>
+        <p class="lead rv">Bấm vào bất kỳ phần nào bên dưới để nhảy thẳng tới nội dung bạn quan tâm.</p>
+        <div class="toc-grid rv">
+          <a class="toc-card" href="#misa-30-nam">
+            <span class="tc-num">Phần 01 · Trang 04–06</span>
+            <h3>Về MISA AMIS</h3>
+            <p>30+ năm đồng hành doanh nghiệp Việt, khách hàng tiêu biểu &amp; các đơn vị cùng phân khúc.</p>
+          </a>
+          <a class="toc-card" href="#boi-canh">
+            <span class="tc-num">Phần 02 · Trang 07–08</span>
+            <h3>Bối cảnh vận hành</h3>
+            <p>08 bộ phận chuyên môn × đa gói thầu kiểm định/XD và 05 nút thắt khi vận hành qua Zalo.</p>
+          </a>
+          <a class="toc-card" href="#kien-truc">
+            <span class="tc-num">Phần 03 · Trang 09–13</span>
+            <h3>Giải pháp &amp; 3 Demo thực tế</h3>
+            <p>Kiến trúc 1 trục, sơ đồ vận hành với MISA AMIS &amp; 3 màn mô phỏng Công việc, Quy trình, Văn thư.</p>
+          </a>
+          <a class="toc-card" href="#ai-ava">
+            <span class="tc-num">Phần 04 · Trang 14–15</span>
+            <h3>Trợ lý AI AVA &amp; So sánh</h3>
+            <p>So sánh AI khi có dữ liệu nội bộ thật &amp; đối chiếu MISA AMIS vs. Base.vn.</p>
+          </a>
+          <a class="toc-card" href="#trien-khai">
+            <span class="tc-num">Phần 05 · Trang 16–18</span>
+            <h3>Lộ trình triển khai 30 ngày</h3>
+            <p>05 bước Go-live theo mô hình 10 Pioneer, Ban dự án 2 bên &amp; bản đồ quy trình chuẩn ngành.</p>
+          </a>
+          <a class="toc-card" href="#cam-on">
+            <span class="tc-num">Phần 06 · Trang 19</span>
+            <h3>Kết luận &amp; Bước tiếp theo</h3>
+            <p>Tóm lược giá trị chuyển đổi số trong 30 ngày &amp; gợi ý lịch trải nghiệm trực tiếp cùng MISA.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · HÀNH TRÌNH 30+ NĂM MISA (3 TẦNG FULL-WIDTH KEYNOTE) -->
+    <section id="misa-30-nam" class="board dark" data-ch="c2">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="eb-n">04</span><span>Phần 01 · Về MISA AMIS</span><span class="eb-sep">›</span><span>Hành trình 30+ năm</span></p>
+        <h2 class="rv">Hơn 30 năm MISA: từ kế toán chuẩn mực tới <span class="g">nền tảng AI hợp nhất</span></h2>
+
+        <!-- Tầng 1: 4 Thẻ KPI kính mờ cỡ đại -->
+        <div class="misa-kpis rv">
+          <div class="mk-card"><b data-count="30" data-suffix="+ năm">30+ năm</b><span>Tiên phong công nghệ Make in Vietnam</span></div>
+          <div class="mk-card"><b data-count="350" data-suffix="K+">350K+</b><span>Doanh nghiệp, tổ chức &amp; hộ KD tin dùng</span></div>
+          <div class="mk-card"><b data-count="40" data-suffix="+ app">40+ app</b><span>Hợp nhất Tài chính · HRM · CRM · VP số</span></div>
+          <div class="mk-card gold"><b data-count="22" data-suffix=" QG">22 QG</b><span>Hiện diện toàn cầu · Thương hiệu Quốc gia</span></div>
+        </div>
+
+        <!-- Tầng 2: 3 Kỷ nguyên + Trục Timeline ngang toàn màn hình -->
+        <div class="tl-eras rv">
+          <div class="tl-era"><strong>01 · System of Record (1994–2011)</strong><small>Chuẩn mực Kế toán &amp; Dữ liệu lõi</small></div>
+          <div class="tl-era"><strong>02 · System of Collaboration (2012–2023)</strong><small>Cloud-First &amp; Hệ sinh thái 40+ app AMIS</small></div>
+          <div class="tl-era ai"><strong>03 · System of Intelligence (2024–26)</strong><small>Agentic AI · Trợ lý MISA AVA &amp; OneAI</small></div>
+        </div>
+
+        <div class="tl-rail-wrap rv">
+          <div class="tl-tabs" role="tablist">
+            <button class="tl-btn on" type="button"><span class="tl-node"></span><b>1994</b><small>Khởi nguồn</small></button>
+            <button class="tl-btn" type="button"><span class="tl-node"></span><b>2000s</b><small>Phủ 63 tỉnh</small></button>
+            <button class="tl-btn" type="button"><span class="tl-node"></span><b>2012</b><small>Cloud-First</small></button>
+            <button class="tl-btn" type="button"><span class="tl-node"></span><b>2020</b><small>MISA AMIS</small></button>
+            <button class="tl-btn" type="button"><span class="tl-node"></span><b>2024–26</b><small>AI AVA</small></button>
+          </div>
+        </div>
+
+        <div class="tl-stage-grid rv">
+          <div class="tl-stage">
+            <div class="tl-pane on" data-img="assets/images/milestones/m1-1994.jpg" data-cap="1994 · Chủ tịch HĐQT Lữ Thành Long · Tin cậy – Tiện ích – Tận tình">
+              <span class="tl-yr">1994 · Đặt nền móng</span>
+              <h3>Phần mềm tài chính – kế toán Make in Vietnam</h3>
+              <p>Khởi nghiệp với chuẩn mực kế toán Việt Nam và triết lý <em>“Tin cậy – Tiện ích – Tận tình”</em>, xây dựng nền tảng dữ liệu tài chính chuẩn xác cho doanh nghiệp Việt.</p>
+              <div class="tl-tags"><span>Make in Vietnam</span><span>Kế toán chuẩn mực</span></div>
+            </div>
+            <div class="tl-pane" data-img="assets/images/milestones/m2-2000s.png" data-cap="2000s · Hội nghị Lãnh đạo MISA · Phụng sự xã hội">
+              <span class="tl-yr">2000s · Phủ sóng toàn quốc</span>
+              <h3>Dẫn đầu khối Doanh nghiệp &amp; Cơ quan Nhà nước</h3>
+              <p>Mở rộng văn phòng trên toàn quốc, đồng hành hàng chục nghìn doanh nghiệp và đơn vị HCSN tại 63 tỉnh thành — nền móng hiểu sâu quy chuẩn hành chính Việt Nam.</p>
+              <div class="tl-tags"><span>MISA SME</span><span>63 tỉnh thành</span></div>
+            </div>
+            <div class="tl-pane" data-img="assets/images/milestones/m3-2012.jpg" data-cap="2012 · Lan tỏa đào tạo &amp; chuẩn hóa kế toán toàn quốc">
+              <span class="tl-yr">2012 · Tiên phong Cloud</span>
+              <h3>Điều hành doanh nghiệp mọi lúc trên đám mây</h3>
+              <p>Chuyển dịch kiến trúc Cloud-First &amp; Mobile, cho phép Ban lãnh đạo duyệt việc, ký số và theo dõi báo cáo tức thì ngay trên điện thoại khi đi công tác.</p>
+              <div class="tl-tags"><span>Cloud-First</span><span>Mobile điều hành</span></div>
+            </div>
+            <div class="tl-pane" data-img="assets/images/milestones/m4-2020.jpg" data-cap="2020–2023 · Giải thưởng Đổi mới Sáng tạo Việt Nam (NIC)">
+              <span class="tl-yr">2020 · Hệ sinh thái MISA AMIS</span>
+              <h3>4 trụ cột quản trị trên 1 trục dữ liệu duy nhất</h3>
+              <p>Hợp nhất Kế toán, CRM, Nhân sự (HRM) và Văn phòng số (Công việc, Quy trình, Văn thư, WeSign) — đạt Thương hiệu Quốc gia Việt Nam.</p>
+              <div class="tl-tags"><span>40+ Ứng dụng</span><span>Thương hiệu Quốc gia</span></div>
+            </div>
+            <div class="tl-pane" data-img="assets/images/milestones/m5-2026-ai.webp" data-cap="2024–2026 · Kỷ nguyên Agentic AI (MISA AVA)">
+              <span class="tl-yr">2024–2026 · Kỷ nguyên Agentic AI</span>
+              <h3>Tích hợp Trợ lý AI MISA AVA &amp; OneAI</h3>
+              <p>AI đọc thẳng dữ liệu vận hành sạch giúp CEO tra cứu tiến độ 9 dự án, tóm tắt công văn, nhắc việc tự động và tổng hợp báo cáo trong vài giây.</p>
+              <div class="tl-tags"><span>MISA AVA</span><span>AMIS OneAI</span><span>Agentic Enterprise</span></div>
+            </div>
+          </div>
+
+          <div class="eco-card">
+            <img id="tlPhoto" src="assets/images/milestones/m1-1994.jpg" alt="Cột mốc phát triển MISA 30+ năm">
+            <span class="eco-cap" id="tlCap">1994 · Chủ tịch HĐQT Lữ Thành Long · Tin cậy – Tiện ích – Tận tình</span>
+          </div>
+        </div>
+
+        <!-- Tầng 3: Dải bảo chứng 5 chứng chỉ quốc tế & quốc gia -->
+        <div class="misa-certs-strip rv">
+          <span>Bảo chứng chuẩn quốc tế &amp; quốc gia</span>
+          <div class="certs-logos">
+            <img src="assets/logos/certs/iso-27001.png" alt="ISO/IEC 27001">
+            <img src="assets/logos/certs/iso-27017.png" alt="ISO/IEC 27017">
+            <img src="assets/logos/certs/cmmi.png" alt="CMMI Level 3">
+            <img src="assets/logos/certs/csa.png" alt="CSA STAR">
+            <img src="assets/logos/certs/thqg.webp" alt="Thương hiệu Quốc gia Việt Nam">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · KHÁCH HÀNG TIÊU BIỂU (MARQUEE ÊM 68s/76s + DẢI Ý NGHĨA VỚI DOANH NGHIỆP) -->
+    <section id="khach-hang" class="board white" data-ch="c2">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="eb-n">05</span><span>Phần 01 · Về MISA AMIS</span><span class="eb-sep">›</span><span>Khách hàng tiêu biểu</span></p>
+        <h2 class="rv">Hơn 350.000 doanh nghiệp &amp; tổ chức <span class="g">đồng hành cùng MISA</span></h2>
+        <p class="lead rv">Logo tự động lên màu gốc khi rê chuột — bảo chứng năng lực triển khai từ khối Chính phủ đến doanh nghiệp vừa và lớn.</p>
+
+        <!-- Băng chuyền 2 hàng chạy êm ngược chiều (68s & 76s) -->
+        <div class="mq2 rv">
+          <div class="mq">
+            <div class="mq-t">
+              <span class="lg-chip"><img src="assets/logos/clients/customer-1.webp" alt="Khách hàng MISA 1"></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-2.webp" alt="Khách hàng MISA 2"></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-3.webp" alt="Khách hàng MISA 3"></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-4.webp" alt="Khách hàng MISA 4"></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-5.webp" alt="Khách hàng MISA 5"></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-6.webp" alt="Khách hàng MISA 6"></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-1.webp" alt=""></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-2.webp" alt=""></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-3.webp" alt=""></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-4.webp" alt=""></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-5.webp" alt=""></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-6.webp" alt=""></span>
+            </div>
+          </div>
+          <div class="mq rev">
+            <div class="mq-t">
+              <span class="lg-chip"><img src="assets/logos/clients/customer-7.webp" alt="Khách hàng MISA 7"></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-8.webp" alt="Khách hàng MISA 8"></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-9.webp" alt="Khách hàng MISA 9"></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-10.webp" alt="Khách hàng MISA 10"></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-11.webp" alt="Khách hàng MISA 11"></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-12.webp" alt="Khách hàng MISA 12"></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-7.webp" alt=""></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-8.webp" alt=""></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-9.webp" alt=""></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-10.webp" alt=""></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-11.webp" alt=""></span>
+              <span class="lg-chip"><img src="assets/logos/clients/customer-12.webp" alt=""></span>
+            </div>
+          </div>
+        </div>
+
+        <p class="swipe-hint">← Vuốt ngang xem nhận xét →</p>
+        <div class="qt-wrap rv">
+          <div class="qt-stage">
+            <article class="qt-card">
+              <div class="qt-head">
+                <img src="assets/images/testimonial-1.webp" alt="Ông Nguyễn Mạnh Hùng">
+                <div>
+                  <b>Ông Nguyễn Mạnh Hùng</b>
+                  <small>Nguyên Bộ trưởng Bộ Khoa học &amp; Công nghệ</small>
+                </div>
+              </div>
+              <blockquote>“Tinh thần của MISA là Make In Vietnam và chưa bao giờ gia công cho nước ngoài. Các bạn đã tạo nên sản phẩm Việt Nam, thương hiệu Việt Nam.”</blockquote>
+              <span class="qt-bar"></span>
+            </article>
+
+            <article class="qt-card q0">
+              <div class="qt-head">
+                <img src="assets/images/testimonial-2.webp" alt="Ông Nguyễn Huy Dũng">
+                <div>
+                  <b>Ông Nguyễn Huy Dũng</b>
+                  <small>Thứ trưởng Bộ Văn hóa, Thể thao &amp; Du lịch</small>
+                </div>
+              </div>
+              <blockquote>“Tôi hoàn toàn tin tưởng bộ công cụ quản trị của MISA trong việc số hóa vận hành, kết nối dữ liệu và đẩy nhanh Chuyển đổi số quốc gia.”</blockquote>
+              <span class="qt-bar"></span>
+            </article>
+
+            <article class="qt-card">
+              <div class="qt-head">
+                <img src="assets/images/testimonial-3.webp" alt="GS.TS Đoàn Xuân Tiên">
+                <div>
+                  <b>GS.TS Đoàn Xuân Tiên</b>
+                  <small>Chủ tịch Hội Kế toán &amp; Kiểm toán Việt Nam</small>
+                </div>
+              </div>
+              <blockquote>“MISA đã có hệ sinh thái sản phẩm đồng hành bền vững suốt nhiều thập kỷ, chuẩn hóa quản trị tài chính và mở rộng mạnh mẽ sang chuyển đổi số.”</blockquote>
+              <span class="qt-bar"></span>
+            </article>
+          </div>
+        </div>
+
+        <!-- Dải kết luận McKinsey Editorial: Ý nghĩa với DN Tư vấn Kiểm định & XD -->
+        <div class="client-takeaway rv">
+          <b>Ý nghĩa với DN Tư vấn Kiểm định &amp; XD:</b>
+          <span>Hạ tầng đạt chuẩn Chính phủ &amp; ISO/IEC 27001 đảm bảo an toàn tuyệt đối cho hồ sơ kiểm định kết cấu, chứng thư thí nghiệm LAS-XD, bản vẽ thiết kế và hợp đồng dự án.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · DOANH NGHIỆP CÙNG PHÂN KHÚC (POPUP CHI TIẾT + MOBILE SWIPE) -->
+    <section id="cung-phan-khuc" class="board light" data-ch="c2">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="eb-n">06</span><span>Phần 01 · Về MISA AMIS</span><span class="eb-sep">›</span><span>Cùng phân khúc</span></p>
+        <h2 class="rv">Bài toán thực tế tại các DN <span class="g">Tư vấn Kiểm định, Giám sát &amp; Xây dựng</span> trên MISA AMIS</h2>
+        <p class="lead rv">Bấm vào từng thẻ để xem nhanh cách các doanh nghiệp cùng ngành Tư vấn Kiểm định &amp; Xây dựng Công trình tháo gỡ điểm nghẽn.</p>
+
+        <p class="swipe-hint">← Vuốt ngang &amp; bấm thẻ để xem chi tiết →</p>
+        <div class="peer-grid rv">
+          <article class="peer-card"
+            data-tag="Tư vấn Kiểm định &amp; LAS-XD · ~75 nhân sự"
+            data-title="Chuẩn hóa điều hành đa gói thầu kiểm định &amp; sổ công văn"
+            data-pain="Ban Giám đốc phải rà soát hàng chục nhóm Zalo mỗi sáng để nắm tiến độ khảo sát hiện trường, thử nghiệm mẫu LAS-XD và lập chứng thư; công văn từ Sở Xây dựng và Chủ đầu tư bị chậm chuyển tiếp."
+            data-sol="Triển khai bộ 3 AMIS Công việc + AMIS Quy trình + AMIS Văn thư. Thiết lập không gian riêng cho từng gói thầu, liên thông VP Chính ↔ Phòng LAS-XD và số hóa 100% công văn đi/đến."
+            data-res="Giảm 70% thời gian họp giao ban tuần; 100% công văn đến được phân luồng xử lý trong vòng 30 phút và tra cứu hồ sơ kiểm định trong 5 giây.">
+            <div class="peer-meta">
+              <span class="peer-tag">Kiểm định &amp; LAS-XD</span>
+              <span class="peer-kpi">↓ 70% họp giao ban</span>
+            </div>
+            <h3>Điều hành đồng thời nhiều gói kiểm định &amp; công văn Sở ban ngành</h3>
+            <p>Số hóa tiến độ khảo sát – thử nghiệm LAS-XD – phát hành chứng thư và luồng công văn giữa VP Chính với Phòng Thí nghiệm.</p>
+            <span class="peer-more">Bấm xem chi tiết →</span>
+          </article>
+
+          <article class="peer-card"
+            data-tag="Tư vấn Giám sát &amp; Thi công · ~120 nhân sự"
+            data-title="Phê duyệt Tạm ứng công tác phí, Hiệu chuẩn thiết bị &amp; Vật tư 1 chạm"
+            data-pain="Phiếu tạm ứng đoàn khảo sát, đề nghị hiệu chuẩn thiết bị đo và vật tư công trường phải chuyển bản giấy về văn phòng chờ ký 3–5 ngày, làm chậm tiến độ ra hiện trường."
+            data-sol="Số hóa các quy trình phê duyệt cốt lõi trên AMIS Quy trình kết hợp ký số AMIS WeSign, phân tầng hạn mức tự động rẽ nhánh theo giá trị tờ trình."
+            data-res="Thời gian duyệt tờ trình rút từ 3,5 ngày xuống còn dưới 2 giờ ngay trên điện thoại Ban lãnh đạo; minh bạch lịch sử duyệt 100%.">
+            <div class="peer-meta">
+              <span class="peer-tag">TVGS &amp; Xây dựng</span>
+              <span class="peer-kpi">Duyệt &lt; 2 giờ</span>
+            </div>
+            <h3>Phê duyệt tạm ứng đoàn khảo sát &amp; thiết bị không chờ bản giấy</h3>
+            <p>Rẽ nhánh hạn mức phê duyệt tự động từ Trưởng đoàn / Chỉ huy trưởng → Kế toán → Ban Giám đốc ngay trên di động.</p>
+            <span class="peer-more">Bấm xem chi tiết →</span>
+          </article>
+
+          <article class="peer-card"
+            data-tag="Tư vấn Thiết kế &amp; Kiểm định · ~65 nhân sự"
+            data-title="Liên thông từ Hợp đồng gói thầu tới soát xét QA/QC &amp; nghiệm thu"
+            data-pain="Phòng Kinh doanh/Đấu thầu, Trung tâm Kiểm định, Phòng LAS-XD và Kế toán theo dõi tiến độ bàn giao chứng thư trên file Excel rời rạc, dễ sót hồ sơ thanh quyết toán."
+            data-sol="Dựng luồng phối hợp liên phòng ban trên AMIS Công việc &amp; Quy trình: tự động sinh việc cho Kiểm định, LAS-XD và QA/QC ngay khi ký hợp đồng."
+            data-res="Loại bỏ 100% sai sót bàn giao hồ sơ liên phòng; Giám đốc nhìn thấy ngay điểm nghẽn nằm ở khâu nào theo thời gian thực.">
+            <div class="peer-meta">
+              <span class="peer-tag">Thiết kế &amp; QA/QC</span>
+              <span class="peer-kpi">0% sót hồ sơ</span>
+            </div>
+            <h3>Phối hợp liên phòng: Đấu thầu ↔ Kiểm định ↔ LAS-XD ↔ Kế toán</h3>
+            <p>Tự động chuyển giao công việc và kiểm soát SLA từ lúc lập đề cương tới soát xét QA/QC và nghiệm thu.</p>
+            <span class="peer-more">Bấm xem chi tiết →</span>
+          </article>
+
+          <article class="peer-card"
+            data-tag="Tập đoàn Đa công ty thành viên · ~150 nhân sự"
+            data-title="Lộ trình cuốn chiếu Văn phòng số → Kế toán &amp; HRM hợp nhất"
+            data-pain="Từng dùng rời rạc 3 phần mềm khác nhau nhưng nhân viên ngại đăng nhập nhiều tài khoản, dữ liệu nhân sự và tài chính không đồng bộ với công việc."
+            data-sol="Bắt đầu gọn trong 30 ngày bằng Văn phòng số MISA AMIS cho toàn bộ nhân sự, sau đó mở rộng liền mạch sang AMIS Kế toán và AMIS HRM trên cùng 1 tài khoản."
+            data-res="Tỷ lệ nhân sự dùng thường xuyên đạt 94% sau 45 ngày; tiết kiệm ~35% tổng chi phí bản quyền dài hạn so với dùng phần mềm rời rạc.">
+            <div class="peer-meta">
+              <span class="peer-tag">Đa công ty thành viên</span>
+              <span class="peer-kpi">94% nhân sự dùng thật</span>
+            </div>
+            <h3>Triển khai cuốn chiếu 2 giai đoạn trên 1 nền tảng duy nhất</h3>
+            <p>Bắt đầu tinh gọn từ Văn phòng số, giữ nguyên 1 tài khoản để mở rộng sang Kế toán &amp; Nhân sự sau này.</p>
+            <span class="peer-more">Bấm xem chi tiết →</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 · 08 BỘ PHẬN CHUYÊN MÔN × ĐA GÓI THẦU / DỰ ÁN -->
+    <section id="boi-canh" class="board white" data-ch="c3">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="eb-n">07</span><span>Phần 02 · Bối cảnh vận hành</span><span class="eb-sep">›</span><span>Cơ cấu tổ chức</span></p>
+        <h2 class="rv">08 Bộ phận chuyên môn phối hợp liên hoàn trên <span class="g">Đa gói thầu &amp; Dự án</span></h2>
+        <p class="lead rv">Mọi gói thầu kiểm định, thí nghiệm và xây dựng đều đòi hỏi phối hợp xuyên suốt giữa Văn phòng chính, Phòng Thí nghiệm LAS-XD và các đoàn hiện trường.</p>
+
+        <p class="swipe-hint">← Vuốt ngang xem 8 bộ phận →</p>
+        <div class="dept-grid rv">
+          <article class="dept-card"><span class="dept-n">01</span><h3>Phòng Tài chính – Kế toán</h3><p>Tạm ứng công tác phí hiện trường, hóa đơn thiết bị, thẩm định thanh toán &amp; quyết toán thầu phụ.</p></article>
+          <article class="dept-card"><span class="dept-n">02</span><h3>Phòng Hành chính – Văn thư</h3><p>Công văn đi–đến (Sở XD, Chủ đầu tư), đóng dấu chứng thư, điều xe công tác &amp; mua sắm VPP.</p></article>
+          <article class="dept-card"><span class="dept-n">03</span><h3>Phòng Kinh doanh – Đấu thầu</h3><p>Lập hồ sơ dự thầu, báo giá kiểm định/tư vấn, theo dõi hợp đồng &amp; nghiệm thu bàn giao.</p></article>
+          <article class="dept-card"><span class="dept-n">04</span><h3>TT Kiểm định Công trình</h3><p>Lập đề cương kiểm định, khảo sát hiện trạng kết cấu, đánh giá an toàn chịu lực &amp; báo cáo.</p></article>
+          <article class="dept-card"><span class="dept-n">05</span><h3>Phòng Thí nghiệm (LAS-XD)</h3><p>Tiếp nhận mẫu bê tông/thép/đất, thử nghiệm vật liệu, kiểm soát hiệu chuẩn &amp; xuất kết quả.</p></article>
+          <article class="dept-card"><span class="dept-n">06</span><h3>Phòng Thiết kế &amp; Giám sát</h3><p>Thiết kế bản vẽ thi công, tư vấn giám sát chất lượng công trình &amp; nhật ký hiện trường.</p></article>
+          <article class="dept-card"><span class="dept-n">07</span><h3>Đội Thi công &amp; Sửa chữa</h3><p>Kế hoạch thi công gia cố kết cấu, cấp vật tư, quản lý tổ đội &amp; nghiệm thu hoàn công.</p></article>
+          <article class="dept-card"><span class="dept-n">08</span><h3>Phòng QL Chất lượng (QA/QC)</h3><p>Kiểm soát quy trình ISO/IEC 17025, soát xét chứng thư kiểm định &amp; hồ sơ hoàn công.</p></article>
+        </div>
+
+        <div class="vp-strip rv">
+          <span>Phạm vi phối hợp liên địa điểm: Văn phòng chính ↔ Phòng LAS-XD ↔ Đoàn hiện trường</span>
+          <div class="vp-tags">
+            <span>Kiểm định kết cấu</span><span>Thí nghiệm LAS-XD</span><span>Tư vấn Giám sát</span><span>Thiết kế &amp; Gia cố</span><span>+ Đa gói thầu đồng thời</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 · SƠ ĐỒ VẬN HÀNH HIỆN TẠI — 05 ĐIỂM NÓNG DỮ LIỆU RỜI RẠC (ZALO & BẢN GIẤY) -->
+    <section id="hien-tai" class="board light" data-ch="c3">
+      <div class="wrap">
+        <div class="sw-head rv">
+          <div>
+            <p class="eyebrow"><span class="eb-n">08</span><span>SƠ ĐỒ VẬN HÀNH HIỆN TẠI</span></p>
+            <h2 class="sw-title">Điểm nóng: <span class="sw-hl-pain">dữ liệu rời rạc qua Zalo và bản giấy</span></h2>
+          </div>
+        </div>
+
+        <p class="swipe-hint">← Vuốt ngang xem trọn sơ đồ điểm nóng →</p>
+
+        <div class="sw-board rv">
+          <svg class="sw-svg" viewBox="0 0 1120 416" role="img" aria-label="Sơ đồ 5 nút thắt vận hành hiện tại qua Zalo và bản giấy">
+            <defs>
+              <filter id="swPainShadow" x="-8%" y="-12%" width="116%" height="132%">
+                <feDropShadow dx="0" dy="2.5" stdDeviation="3.5" flood-color="#0f172a" flood-opacity="0.05"/>
+              </filter>
+              <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#e11d48"/>
+              </marker>
+            </defs>
+
+            <!-- 6 LÀN PHÒNG BAN -->
+            <rect x="0" y="0" width="1120" height="70" fill="#fff7ed"/>
+            <rect x="0" y="70" width="1120" height="69" fill="#ffffff"/>
+            <rect x="0" y="139" width="1120" height="69" fill="#f8fafc"/>
+            <rect x="0" y="208" width="1120" height="69" fill="#ffffff"/>
+            <rect x="0" y="277" width="1120" height="69" fill="#f8fafc"/>
+            <rect x="0" y="346" width="1120" height="70" fill="#ffffff"/>
+
+            <g stroke="#e2e8f0" stroke-width="1">
+              <line x1="0" y1="70" x2="1120" y2="70"/>
+              <line x1="0" y1="139" x2="1120" y2="139"/>
+              <line x1="0" y1="208" x2="1120" y2="208"/>
+              <line x1="0" y1="277" x2="1120" y2="277"/>
+              <line x1="0" y1="346" x2="1120" y2="346"/>
+            </g>
+
+            <!-- CỘT TRÁI -->
+            <g font-family="Lexend, Be Vietnam Pro, sans-serif">
+              <text x="20" y="31" font-size="13.5" font-weight="700" fill="#0f172a">Ban Lãnh đạo</text>
+              <text x="20" y="49" font-size="11" font-weight="500" fill="#c2410c">Nhóm Zalo, hay đi công tác</text>
+
+              <text x="20" y="100" font-size="13.5" font-weight="700" fill="#0f172a">TT Kiểm định &amp; TVGS</text>
+              <text x="20" y="118" font-size="11" font-weight="500" fill="#64748b">Zalo gói thầu, file rời</text>
+
+              <text x="20" y="169" font-size="13.5" font-weight="700" fill="#0f172a">Phòng LAS-XD &amp; Thi công</text>
+              <text x="20" y="187" font-size="11" font-weight="500" fill="#64748b">Sổ mẫu thử, ảnh Zalo</text>
+
+              <text x="20" y="238" font-size="13.5" font-weight="700" fill="#0f172a">Phòng Tài chính</text>
+              <text x="20" y="256" font-size="11" font-weight="500" fill="#64748b">Phiếu giấy, Excel thủ công</text>
+
+              <text x="20" y="307" font-size="13.5" font-weight="700" fill="#0f172a">Phòng Hành chính &amp; QA/QC</text>
+              <text x="20" y="325" font-size="11" font-weight="500" fill="#64748b">Chuyển phát giấy VP – LAS</text>
+
+              <text x="20" y="376" font-size="13.5" font-weight="700" fill="#0f172a">Điều hành &amp; Báo cáo</text>
+              <text x="20" y="394" font-size="11" font-weight="500" fill="#64748b">Tổng hợp tay cuối tuần</text>
+            </g>
+
+            <!-- MŨI TÊN ĐỨT ĐOẠN MÀU ĐỎ -->
+            <g fill="none" stroke="#e11d48" stroke-width="1.8" stroke-dasharray="5 4">
+              <path d="M 299 57 L 299 80" marker-end="url(#arrRed)"/>
+              <path d="M 378 104 L 398 104" marker-end="url(#arrRed)"/>
+              <path d="M 479 126 L 479 149" marker-end="url(#arrRed)"/>
+              <path d="M 558 173 L 578 173" marker-end="url(#arrRed)"/>
+              <path d="M 659 195 L 659 218" marker-end="url(#arrRed)"/>
+              <path d="M 738 242 L 758 242" marker-end="url(#arrRed)"/>
+              <path d="M 839 264 L 839 287" marker-end="url(#arrRed)"/>
+              <path d="M 918 311 L 938 311" marker-end="url(#arrRed)"/>
+              <path d="M 1019 333 L 1019 356" marker-end="url(#arrRed)"/>
+            </g>
+
+            <!-- NHÃN ĐỨT GÃY -->
+            <g font-family="Be Vietnam Pro, sans-serif" font-size="10.5" font-weight="600" fill="#e11d48">
+              <text x="307" y="73">nhắn nhóm Zalo</text>
+              <text x="487" y="142">gọi hỏi, Zalo</text>
+              <text x="667" y="211">chụp ảnh, chờ giấy</text>
+              <text x="847" y="280">chuyển phát giấy</text>
+              <text x="1010" y="349" text-anchor="end">tổng hợp tay</text>
+            </g>
+
+            <!-- CÁC KHỐI RỜI RẠC -->
+            <g class="sw-node" data-step="1" filter="url(#swPainShadow)">
+              <rect x="220" y="13" width="158" height="44" rx="10" fill="#ffffff" stroke="#fb923c" stroke-width="1.8"/>
+              <text x="299" y="32" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Giao việc qua Zalo</text>
+              <text x="299" y="47" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">10 đầu mối · nhiều nhóm</text>
+            </g>
+
+            <g class="sw-node" data-step="1" filter="url(#swPainShadow)">
+              <rect x="220" y="82" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <text x="299" y="101" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Trôi tin nhắn giao việc</text>
+              <text x="299" y="116" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">Thiếu hạn &amp; người làm</text>
+            </g>
+
+            <g class="sw-node" data-step="2" filter="url(#swPainShadow)">
+              <rect x="400" y="82" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <text x="479" y="101" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Hồ sơ khảo sát rời rạc</text>
+              <text x="479" y="116" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">GĐ phải gọi Trưởng đoàn</text>
+            </g>
+
+            <g class="sw-node" data-step="2" filter="url(#swPainShadow)">
+              <rect x="400" y="151" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <text x="479" y="170" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Báo cáo ảnh Zalo</text>
+              <text x="479" y="185" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">Sổ tay, dễ thất lạc</text>
+            </g>
+
+            <g class="sw-node" data-step="3" filter="url(#swPainShadow)">
+              <rect x="580" y="151" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <text x="659" y="170" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Đề xuất vật tư / hiệu chuẩn</text>
+              <text x="659" y="185" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">Thiết bị LAS-XD · tạm ứng</text>
+            </g>
+
+            <g class="sw-node" data-step="3" filter="url(#swPainShadow)">
+              <rect x="580" y="220" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <text x="659" y="239" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Khó soi định mức chi</text>
+              <text x="659" y="254" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">Đối chiếu Excel thủ công</text>
+            </g>
+
+            <g class="sw-node" data-step="3" filter="url(#swPainShadow)">
+              <rect x="760" y="220" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <text x="839" y="239" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Tắc duyệt khi công tác</text>
+              <text x="839" y="254" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">Chờ GĐ về VP ký giấy</text>
+            </g>
+
+            <g class="sw-node" data-step="4" filter="url(#swPainShadow)">
+              <rect x="760" y="289" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <text x="839" y="308" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Gửi giấy VP ↔ LAS-XD</text>
+              <text x="839" y="323" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">Dễ trễ công văn Sở XD</text>
+            </g>
+
+            <g class="sw-node" data-step="4" filter="url(#swPainShadow)">
+              <rect x="940" y="289" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+              <text x="1019" y="308" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Khó tra lịch sử bút phê</text>
+              <text x="1019" y="323" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">Lưu tủ hồ sơ, bản cứng</text>
+            </g>
+
+            <g class="sw-node" data-step="5" filter="url(#swPainShadow)">
+              <rect x="940" y="358" width="158" height="44" rx="10" fill="#fff1f2" stroke="#fda4af" stroke-width="1.6"/>
+              <text x="1019" y="377" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Tổng hợp tay Excel</text>
+              <text x="1019" y="392" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#e11d48">Mù tiến độ · Thiếu KPI NS</text>
+            </g>
+
+            <!-- 5 ĐIỂM NÓNG ĐÁNH SỐ ĐỎ (1..5) -->
+            <g class="sw-badge" data-step="1">
+              <circle cx="386" cy="83" r="11.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
+              <text x="386" y="87" text-anchor="middle" font-family="Lexend, sans-serif" font-size="11" font-weight="700" fill="#ffffff">1</text>
+            </g>
+            <g class="sw-badge" data-step="2">
+              <circle cx="566" cy="152" r="11.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
+              <text x="566" y="156" text-anchor="middle" font-family="Lexend, sans-serif" font-size="11" font-weight="700" fill="#ffffff">2</text>
+            </g>
+            <g class="sw-badge" data-step="3">
+              <circle cx="746" cy="221" r="11.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
+              <text x="746" y="225" text-anchor="middle" font-family="Lexend, sans-serif" font-size="11" font-weight="700" fill="#ffffff">3</text>
+            </g>
+            <g class="sw-badge" data-step="4">
+              <circle cx="926" cy="290" r="11.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
+              <text x="926" y="294" text-anchor="middle" font-family="Lexend, sans-serif" font-size="11" font-weight="700" fill="#ffffff">4</text>
+            </g>
+            <g class="sw-badge" data-step="5">
+              <circle cx="1096" cy="359" r="11.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
+              <text x="1096" y="363" text-anchor="middle" font-family="Lexend, sans-serif" font-size="11" font-weight="700" fill="#ffffff">5</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- 5 THẺ ĐIỂM NÓNG CHÂN TRANG -->
+        <div class="sw-foot rv on">
+          <button type="button" class="sw-pill pain" data-step="1">
+            <i>1</i>
+            <span>Giao việc trôi trong hàng chục nhóm Zalo, không rõ người phụ trách &amp; hạn chót.</span>
+          </button>
+          <button type="button" class="sw-pill pain" data-step="2">
+            <i>2</i>
+            <span>Đi công tác bị "mù" tiến độ khảo sát, thử nghiệm LAS-XD — phải gọi từng Trưởng phòng.</span>
+          </button>
+          <button type="button" class="sw-pill pain" data-step="3">
+            <i>3</i>
+            <span>Tắc duyệt tạm ứng đoàn khảo sát, hiệu chuẩn thiết bị do chờ bản giấy &amp; khó soi định mức.</span>
+          </button>
+          <button type="button" class="sw-pill pain" data-step="4">
+            <i>4</i>
+            <span>Công văn Sở XD &amp; chứng thư chuyển giấy giữa VP Chính – LAS-XD dễ trễ, khó tra bút phê.</span>
+          </button>
+          <button type="button" class="sw-pill pain" data-step="5">
+            <i>5</i>
+            <span>Tổng hợp báo cáo tuần bằng Excel thủ công; cuối tháng thiếu dữ liệu KPI từng nhân sự.</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 · KIẾN TRÚC 1 TRỤC DỮ LIỆU (2 GIAI ĐOẠN) -->
+    <section id="kien-truc" class="board white" data-ch="c4">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="eb-n">09</span><span>Phần 03 · Giải pháp Dữ liệu</span><span class="eb-sep">›</span><span>Kiến trúc tổng thể</span></p>
+        <h2 class="rv">Một trục dữ liệu hợp nhất — <span class="g">Triển khai cuốn chiếu 2 giai đoạn</span></h2>
+        <p class="lead rv">Không ôm đồm hàng chục quy trình cùng lúc gây quá tải — đi đúng trọng tâm Văn phòng số + Văn thư trong 30 ngày để nhân sự dùng thật ngay.</p>
+
+        <div class="arch-grid rv">
+          <div class="arch-col p1">
+            <div class="arch-head">
+              <h3>Giai đoạn 1 · Văn phòng số &amp; Văn thư</h3>
+              <span class="arch-badge">Triển khai ngay · 30 ngày</span>
+            </div>
+            <div class="app-list">
+              <div class="app-item">
+                <img src="assets/icons/congviec.svg" alt="AMIS Công việc">
+                <div><b>AMIS Công việc (Premium)</b><span>Không gian riêng từng gói thầu kiểm định/TVGS/XD, giao việc cha–con, đo hiệu suất &amp; Dashboard mobile cho Giám đốc.</span></div>
+              </div>
+              <div class="app-item">
+                <img src="assets/icons/quytrinh.svg" alt="AMIS Quy trình">
+                <div><b>AMIS Quy trình (Premium)</b><span>Số hóa Tạm ứng/Thanh toán/Hoàn ứng, Mua sắm vật tư rẽ nhánh theo hạn mức, Duyệt báo giá/Hợp đồng &amp; Điều xe.</span></div>
+              </div>
+              <div class="app-item">
+                <img src="assets/icons/wesign.svg" alt="AMIS WeSign">
+                <div><b>AMIS WeSign (Ký tài liệu số)</b><span>Ký tài liệu điện tử hợp pháp ngay trên điện thoại khi Ban lãnh đạo đi công tác (kèm sẵn 100 tài liệu trong gói).</span></div>
+              </div>
+              <div class="app-item">
+                <img src="assets/icons/vanthu.svg" alt="AMIS Văn thư">
+                <div><b>AMIS Văn thư</b><span>Sổ công văn đến/đi (Sở Xây dựng, Cục Giám định, Chủ đầu tư), trình bút phê &amp; chuyển tiếp liền mạch VP Chính ↔ Phòng LAS-XD.</span></div>
+              </div>
+              <div class="app-item">
+                <img src="assets/icons/phonghop.svg" alt="AMIS Phòng họp">
+                <div><b>AMIS Phòng họp <small style="color:var(--misa-blue);font-weight:700">(Kèm sẵn gói Professional)</small></b><span>Lịch họp giao ban tuần, đặt phòng họp &amp; chuyển trực tiếp kết luận họp thành đầu việc cho các tổ đội.</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="arch-col p2">
+            <div class="arch-head">
+              <h3>Giai đoạn 2 · Mở rộng hệ sinh thái</h3>
+              <span class="arch-badge">2027–2028 · Liền mạch</span>
+            </div>
+            <div class="app-list">
+              <div class="app-item">
+                <img src="assets/icons/thongtinnhansu.svg" alt="AMIS Nhân sự">
+                <div><b>AMIS HRM (Nhân sự – Công – Lương)</b><span>Hồ sơ 60–65 NS, chứng chỉ hành nghề kiểm định/TVGS, chấm công mobile hiện trường, tính lương &amp; BHXH.</span></div>
+              </div>
+              <div class="app-item">
+                <img src="assets/icons/crm.svg" alt="AMIS CRM">
+                <div><b>AMIS CRM (Chủ đầu tư &amp; Gói thầu)</b><span>Quản lý danh mục Chủ đầu tư, hồ sơ dự thầu, hợp đồng tư vấn/kiểm định &amp; tiến độ nghiệm thu thanh toán.</span></div>
+              </div>
+              <div class="app-item">
+                <img src="assets/icons/ketoan.svg" alt="AMIS Kế toán">
+                <div><b>AMIS Kế toán &amp; Tài sản</b><span>Liên thông trực tiếp đề nghị tạm ứng/thanh toán sang hạch toán, quản lý thiết bị thí nghiệm LAS-XD &amp; công cụ dụng cụ.</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="honest-bar rv">
+          <strong>Cam kết trung thực:</strong> Toàn bộ hạng mục Giai đoạn 1 đáp ứng 100% tính năng chuẩn có sẵn của MISA AMIS — Go-live ngay trong 30 ngày, không phải chờ lập trình tùy chỉnh phức tạp.
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 · SƠ ĐỒ VẬN HÀNH MỘT LUỒNG VỚI MISA AMIS (CÔNG VIỆC · QUY TRÌNH · WESIGN) -->
+    <section id="so-do-amis" class="board light" data-ch="c4">
+      <div class="wrap">
+        <div class="sw-head rv">
+          <div>
+            <p class="eyebrow"><span class="eb-n">10</span><span>CẢI TIẾN BẰNG DỮ LIỆU</span><span class="eb-sep">›</span><span>SƠ ĐỒ VẬN HÀNH VỚI MISA AMIS</span></p>
+            <h2 class="sw-title">Dữ liệu chạy <span class="sw-hl-flow">một luồng từ giao việc tới ký số &amp; báo cáo</span></h2>
+          </div>
+        </div>
+
+        <p class="swipe-hint">← Vuốt ngang xem trọn sơ đồ một luồng MISA AMIS →</p>
+
+        <div class="sw-board rv">
+          <svg class="sw-svg" viewBox="0 0 1120 490" role="img" aria-label="Sơ đồ vận hành một luồng với AMIS Công việc, AMIS Quy trình và AMIS WeSign">
+            <defs>
+              <filter id="swFlowShadow" x="-8%" y="-12%" width="116%" height="132%">
+                <feDropShadow dx="0" dy="2.5" stdDeviation="3.5" flood-color="#0f172a" flood-opacity="0.06"/>
+              </filter>
+              <marker id="arrFlow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+              </marker>
+            </defs>
+
+            <!-- 7 LÀN PHÒNG BAN PASTEL (70px/làn) -->
+            <rect x="0" y="0" width="1120" height="70" fill="#fff7ed"/>
+            <rect x="0" y="70" width="1120" height="70" fill="#f5f3ff"/>
+            <rect x="0" y="140" width="1120" height="70" fill="#f0fdfa"/>
+            <rect x="0" y="210" width="1120" height="70" fill="#eff6ff"/>
+            <rect x="0" y="280" width="1120" height="70" fill="#faf5ff"/>
+            <rect x="0" y="350" width="1120" height="70" fill="#ecfdf5"/>
+            <rect x="0" y="420" width="1120" height="70" fill="#f8fafc"/>
+
+            <g stroke="#e2e8f0" stroke-width="1">
+              <line x1="0" y1="70" x2="1120" y2="70"/>
+              <line x1="0" y1="140" x2="1120" y2="140"/>
+              <line x1="0" y1="210" x2="1120" y2="210"/>
+              <line x1="0" y1="280" x2="1120" y2="280"/>
+              <line x1="0" y1="350" x2="1120" y2="350"/>
+              <line x1="0" y1="420" x2="1120" y2="420"/>
+            </g>
+
+            <!-- CỘT TRÁI: BỘ PHẬN & ỨNG DỤNG MISA AMIS -->
+            <g font-family="Lexend, Be Vietnam Pro, sans-serif">
+              <text x="20" y="31" font-size="13.5" font-weight="700" fill="#0f172a">Ban Lãnh đạo</text>
+              <text x="20" y="49" font-size="11" font-weight="600" fill="#c2410c">VP Chính · Mobile hiện trường</text>
+
+              <text x="20" y="101" font-size="13.5" font-weight="700" fill="#0f172a">TT Kiểm định &amp; TVGS</text>
+              <text x="20" y="119" font-size="11" font-weight="600" fill="#7c3aed">AMIS Công việc</text>
+
+              <text x="20" y="171" font-size="13.5" font-weight="700" fill="#0f172a">Phòng LAS-XD &amp; Thi công</text>
+              <text x="20" y="189" font-size="11" font-weight="600" fill="#0d9488">AMIS Công việc · Quy trình</text>
+
+              <text x="20" y="241" font-size="13.5" font-weight="700" fill="#0f172a">Phòng Tài chính</text>
+              <text x="20" y="259" font-size="11" font-weight="600" fill="#2563eb">AMIS Quy trình</text>
+
+              <text x="20" y="311" font-size="13.5" font-weight="700" fill="#0f172a">Phòng HC &amp; QA/QC</text>
+              <text x="20" y="329" font-size="11" font-weight="600" fill="#9333ea">AMIS WeSign · Văn thư</text>
+
+              <text x="20" y="381" font-size="13.5" font-weight="700" fill="#0f172a">Dữ liệu chung</text>
+              <text x="20" y="399" font-size="11" font-weight="600" fill="#15803d">một trục dữ liệu</text>
+
+              <text x="20" y="451" font-size="13.5" font-weight="700" fill="#0f172a">Ban Lãnh đạo</text>
+              <text x="20" y="469" font-size="11" font-weight="600" fill="#0066cc">Dashboard Realtime</text>
+            </g>
+
+            <!-- MŨI TÊN LIÊN THÔNG ĐỨT ĐOẠN XANH (ĐỒNG NHẤT MẪU) -->
+            <g fill="none" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 4">
+              <path d="M 299 57 L 299 81" marker-end="url(#arrFlow)"/>
+              <path d="M 378 105 L 398 105" marker-end="url(#arrFlow)"/>
+              <path d="M 479 127 L 479 151" marker-end="url(#arrFlow)"/>
+              <path d="M 558 175 L 578 175" marker-end="url(#arrFlow)"/>
+              <path d="M 659 197 L 659 221" marker-end="url(#arrFlow)"/>
+              <path d="M 738 245 L 758 245" marker-end="url(#arrFlow)"/>
+              <path d="M 839 267 L 839 291" marker-end="url(#arrFlow)"/>
+              <path d="M 918 315 L 938 315" marker-end="url(#arrFlow)"/>
+              <!-- Đường tự cập nhật thẳng từ Làn 5 xuyên qua cạnh phải Làn 6 xuống Dashboard Làn 7 -->
+              <path d="M 1019 337 L 1019 431" marker-end="url(#arrFlow)"/>
+            </g>
+
+            <!-- NHÃN CHUYỂN TIẾP TỰ ĐỘNG -->
+            <g font-family="Be Vietnam Pro, sans-serif" font-size="10.5" font-weight="600" fill="#2563eb">
+              <text x="307" y="73">tự giao cha–con</text>
+              <text x="487" y="143">tự động</text>
+              <text x="667" y="213">chuyển thẩm định</text>
+              <text x="847" y="283">trình ký số Mobile</text>
+              <text x="1010" y="389" text-anchor="end">tự cập nhật</text>
+            </g>
+
+            <!-- CÁC KHỐI NGHIỆP VỤ -->
+            <!-- L1-C1 -->
+            <g filter="url(#swFlowShadow)">
+              <rect x="220" y="13" width="158" height="44" rx="10" fill="#ffffff" stroke="#fb923c" stroke-width="1.8"/>
+              <text x="299" y="32" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Giao kế hoạch gói thầu</text>
+              <text x="299" y="47" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">AMIS Công việc</text>
+            </g>
+
+            <!-- L2-C1 & L2-C2 -->
+            <g filter="url(#swFlowShadow)">
+              <rect x="220" y="83" width="158" height="44" rx="10" fill="#ffffff" stroke="#a855f7" stroke-width="1.6"/>
+              <text x="299" y="102" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Đề cương &amp; Khảo sát</text>
+              <text x="299" y="117" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">rõ người, rõ hạn chót</text>
+            </g>
+            <g filter="url(#swFlowShadow)">
+              <rect x="400" y="83" width="158" height="44" rx="10" fill="#ffffff" stroke="#a855f7" stroke-width="1.6"/>
+              <text x="479" y="102" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Cập nhật tiến độ</text>
+              <text x="479" y="117" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">đủ hồ sơ mới chuyển bước</text>
+            </g>
+
+            <!-- L3-C2 & L3-C3 -->
+            <g filter="url(#swFlowShadow)">
+              <rect x="400" y="153" width="158" height="44" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="1.6"/>
+              <text x="479" y="172" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Thí nghiệm &amp; Thi công</text>
+              <text x="479" y="187" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">kết quả LAS-XD tập trung</text>
+            </g>
+            <g filter="url(#swFlowShadow)">
+              <rect x="580" y="153" width="158" height="44" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="1.6"/>
+              <text x="659" y="172" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Đề nghị vật tư / chi</text>
+              <text x="659" y="187" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">kèm 3 BG · AI AVA tóm tắt</text>
+            </g>
+            <!-- AI AVA Sparkle Badge -->
+            <g aria-label="Trợ lý AI MISA AVA">
+              <circle cx="736" cy="154" r="11" fill="#6366f1" stroke="#ffffff" stroke-width="2"/>
+              <path d="M 736 147.8 L 737.6 152.4 L 742.2 154 L 737.6 155.6 L 736 160.2 L 734.4 155.6 L 729.8 154 L 734.4 152.4 Z" fill="#ffffff"/>
+            </g>
+
+            <!-- L4-C3 & L4-C4 -->
+            <g filter="url(#swFlowShadow)">
+              <rect x="580" y="223" width="158" height="44" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+              <text x="659" y="242" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Thẩm định &amp; Rẽ nhánh</text>
+              <text x="659" y="257" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">tự động theo hạn mức</text>
+            </g>
+            <g filter="url(#swFlowShadow)">
+              <rect x="760" y="223" width="158" height="44" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+              <text x="839" y="242" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Duyệt chi &amp; Giải ngân</text>
+              <text x="839" y="257" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">khớp định mức ngân sách</text>
+            </g>
+
+            <!-- L5-C4 & L5-C5 -->
+            <g filter="url(#swFlowShadow)">
+              <rect x="760" y="293" width="158" height="44" rx="10" fill="#ffffff" stroke="#0f9d58" stroke-width="1.8"/>
+              <text x="839" y="312" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Ký số 1 chạm Mobile</text>
+              <text x="839" y="327" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="600" fill="#0f9d58">AMIS WeSign · hợp pháp</text>
+            </g>
+            <g filter="url(#swFlowShadow)">
+              <rect x="940" y="293" width="158" height="44" rx="10" fill="#ffffff" stroke="#a855f7" stroke-width="1.6"/>
+              <text x="1019" y="312" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Phát hành &amp; Lưu hồ sơ</text>
+              <text x="1019" y="327" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">Chứng thư · Công văn Sở XD</text>
+            </g>
+
+            <!-- L6: DẢI DỮ LIỆU CHUNG (MÀU XANH LÁ NỔI BẬT GIỐNG MẪU) -->
+            <rect x="220" y="364" width="706" height="42" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="1.6"/>
+            <text x="573" y="389.5" text-anchor="middle" font-family="Lexend, Be Vietnam Pro, sans-serif" font-size="12.2" font-weight="700" fill="#15803d">
+              Hồ sơ gói thầu · kết quả LAS-XD · tờ trình &amp; bản ký số WeSign: nhập một lần, mọi phòng ban dùng chung
+            </text>
+
+            <!-- L7-C5: DASHBOARD BAN LÃNH ĐẠO -->
+            <g filter="url(#swFlowShadow)">
+              <rect x="940" y="433" width="158" height="44" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+              <text x="1019" y="452" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Dashboard &amp; KPI</text>
+              <text x="1019" y="467" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="600" fill="#2563eb">toàn bộ gói thầu 1 màn hình</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 · DEMO AUTO-ZOOM #1: AMIS CÔNG VIỆC (9 KHU DỰ ÁN) -->
+    <section id="uc-cong-viec" class="board dark" data-ch="c4">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="eb-n">11</span><span>Phần 03 · Demo tương tác 01</span><span class="eb-sep">›</span><span>AMIS Công việc</span></p>
+        <h2 class="rv">Quản lý đa gói thầu kiểm định &amp; <span class="g">Báo cáo tiến độ realtime cho Giám đốc</span></h2>
+
+        <div class="demo-shell rv" data-demo="cv" data-lb-title="AMIS Công việc — Cơ cấu 8 Phòng &amp; Điều hành Gói thầu Kiểm định – XD" data-overview="Giao diện AMIS Công việc chuẩn nghiệp vụ Tư vấn Kiểm định &amp; Xây dựng — nét 100% Vector, bấm khung màn hình để soi toàn màn hình.">
+          <div class="win-frame">
+            <div class="win-bar">
+              <span class="win-dots"><i></i><i></i><i></i></span>
+              <span class="win-url">🔒 amisapp.misa.vn/task/project · Tư vấn Kiểm định &amp; XD · 09 Gói thầu</span>
+              <div class="win-actions">
+                <span class="win-live">Vector 4K</span>
+                <button class="win-zoom-btn" type="button">🔍 Soi chi tiết</button>
+              </div>
+            </div>
+            <div class="demo-viewport is-vector" title="Bấm để phóng to toàn màn hình siêu nét">
+              <div class="demo-cam">
+                <div class="amis-app">
+                  <div class="amis-hdr">
+                    <div class="amis-hdr-l">
+                      <img src="assets/icons/congviec.svg" alt="AMIS Công việc">
+                      <b>AMIS Công việc</b>
+                      <div class="amis-tabs" data-focus="cv-2">
+                        <span class="on">Bảng Kanban</span>
+                        <span>Danh sách</span>
+                        <span>Gantt</span>
+                        <span>Báo cáo</span>
+                      </div>
+                    </div>
+                    <span class="amis-pill blue">60 nhân sự · 8 Phòng</span>
+                  </div>
+
+                  <div class="cv-body">
+                    <aside class="cv-side" data-focus="cv-1">
+                      <div class="cv-org">KHỐI KỸ THUẬT &amp; VP</div>
+                      <div class="cv-dept on"><span><i style="background:#38bdf8"></i>TT Kiểm định Công trình</span><small>9 gói</small></div>
+                      <div class="cv-dept"><span><i style="background:#f59e0b"></i>Phòng Tài chính</span><small>Kế toán</small></div>
+                      <div class="cv-dept"><span><i style="background:#ec4899"></i>Phòng Hành chính</span><small>Văn thư</small></div>
+                      <div class="cv-dept"><span><i style="background:#22c55e"></i>Phòng LAS-XD</span><small>Mẫu thử</small></div>
+                      <div class="cv-dept"><span><i style="background:#a855f7"></i>Thiết kế &amp; TVGS</span><small>5 dự án</small></div>
+                      <div class="cv-dept"><span><i style="background:#14b8a6"></i>Đội Thi công sửa chữa</span><small>Hiện trường</small></div>
+                      <div class="cv-dept"><span><i style="background:#64748b"></i>Phòng QA/QC</span><small>ISO</small></div>
+                    </aside>
+
+                    <div class="cv-board">
+                      <div class="cv-col" data-focus="cv-3">
+                        <div class="cv-col-h c1"><span>01. Kiểm định &amp; Đề cương</span><span>78%</span></div>
+                        <div class="cv-cards">
+                          <div class="cv-card late">
+                            <div class="cv-tags"><span class="cv-tag urg">⚡ Khẩn cấp</span><span class="cv-tag imp">Nhà máy A</span></div>
+                            <b>Nộp báo cáo kiểm định an toàn chịu lực</b>
+                            <div class="cv-meta"><span>TT Kiểm định</span><span class="due-late">⚠ Quá hạn 2 ngày</span></div>
+                          </div>
+                          <div class="cv-card">
+                            <div class="cv-tags"><span class="cv-tag ok">Đang xử lý</span></div>
+                            <b>Khảo sát hiện trạng kết cấu thép Khu B</b>
+                            <div class="cv-meta"><span>TT Kiểm định</span><span>Hạn: 30/12</span></div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="cv-col" data-focus="cv-4">
+                        <div class="cv-col-h c2"><span>02. Thí nghiệm LAS-XD</span><span>64%</span></div>
+                        <div class="cv-cards">
+                          <div class="cv-card">
+                            <div class="cv-tags"><span class="cv-tag imp">Gói Cầu vượt</span><span class="cv-tag ok">✓ 8/12</span></div>
+                            <b>Thử nghiệm nén mẫu bê tông C30 đợt 3</b>
+                            <div class="cv-meta"><span>LAS-XD ↔ QA/QC</span><span>Hạn: 28/12</span></div>
+                          </div>
+                          <div class="cv-card">
+                            <div class="cv-tags"><span class="cv-tag ok">Siêu âm cọc</span></div>
+                            <b>Xuất phiếu kết quả kiểm tra cọc khoan nhồi</b>
+                            <div class="cv-meta"><span>Phòng LAS-XD</span><span class="due-ok">Đúng tiến độ</span></div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="cv-col">
+                        <div class="cv-col-h c3"><span>03. TVGS &amp; Thi công</span><span>91%</span></div>
+                        <div class="cv-cards">
+                          <div class="cv-card">
+                            <div class="cv-tags"><span class="cv-tag ok">Gia cố kết cấu</span></div>
+                            <b>Nghiệm thu thi công dán sợi Carbon dầm D2</b>
+                            <div class="cv-meta"><span>Đội Thi công</span><span class="due-ok">✓ 6/6 hạng mục</span></div>
+                          </div>
+                          <div class="cv-card">
+                            <div class="cv-tags"><span class="cv-tag ok">TVGS</span></div>
+                            <b>Nhật ký giám sát &amp; soát xét QA/QC tuần 4</b>
+                            <div class="cv-meta"><span>Thiết kế &amp; TVGS</span><span class="due-ok">Đã duyệt</span></div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="cv-kpi-bar">
+                        <div><b>92,4%</b><span>Hoàn thành đúng hạn tháng 12</span></div>
+                        <div><b style="color:#dc2626">02 việc</b><span>Cảnh báo đỏ cần GĐ tháo gỡ</span></div>
+                        <div><b style="color:#059669">0 phút</b><span>Chờ tổng hợp báo cáo Excel</span></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <button class="hs-pin" type="button" data-step="0" style="left:9%;top:42%;" aria-label="Điểm 1">1</button>
+                  <button class="hs-pin" type="button" data-step="1" style="left:36%;top:5.5%;" aria-label="Điểm 2">2</button>
+                  <button class="hs-pin" type="button" data-step="2" style="left:35%;top:32%;" aria-label="Điểm 3">3</button>
+                  <button class="hs-pin" type="button" data-step="3" style="left:60%;top:32%;" aria-label="Điểm 4">4</button>
+                </div>
+              </div>
+            </div>
+            <div class="demo-caption"><b>Toàn cảnh</b><span>Đang khởi chạy mô phỏng...</span></div>
+          </div>
+
+          <div class="demo-panel">
+            <div class="demo-ctrl"><span>4 điểm nghiệp vụ</span><button class="demo-reset" type="button">Toàn cảnh</button></div>
+            <button class="d-step" type="button" data-target="cv-1" data-note="Cơ cấu tách rõ 8 Phòng/Trung tâm chuyên môn và liên thông VP Chính ↔ Phòng LAS-XD — không trôi tin nhắn như Zalo.">
+              <div class="d-step-head"><span class="d-step-num">01</span><strong>Cơ cấu 8 Phòng/Ban &amp; Phòng LAS-XD</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Phân quyền rõ từng trung tâm kiểm định, phòng thí nghiệm và tổ đội — giao việc rõ người chịu trách nhiệm.</small></div>
+            </button>
+            <button class="d-step" type="button" data-target="cv-2" data-note="Trên cùng 1 gói thầu, Ban Giám đốc chuyển tức thì giữa Bảng Kanban, Danh sách, biểu đồ Gantt &amp; Báo cáo tỷ lệ đúng hạn.">
+              <div class="d-step-head"><span class="d-step-num">02</span><strong>Đa góc nhìn: Bảng · Gantt · Báo cáo</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Giám đốc đi hiện trường mở điện thoại thấy ngay tiến độ toàn bộ gói thầu theo Kanban, Gantt hoặc báo cáo realtime.</small></div>
+            </button>
+            <button class="d-step" type="button" data-target="cv-3" data-note="Hạng mục Nộp báo cáo kiểm định an toàn chịu lực quá hạn 2 ngày lập tức bật cảnh báo đỏ gửi thẳng về điện thoại Ban Giám đốc.">
+              <div class="d-step-head"><span class="d-step-num">03</span><strong>Cảnh báo đỏ việc quá hạn &amp; khẩn cấp</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Phát hiện điểm nghẽn hồ sơ kiểm định sớm ngay khi phát sinh thay vì đợi tới cuộc họp giao ban tuần.</small></div>
+            </button>
+            <button class="d-step" type="button" data-target="cv-4" data-note="Phối hợp liên phòng ban giữa Phòng LAS-XD ↔ Phòng QA/QC trên cùng 1 thẻ việc (Thử nghiệm nén mẫu bê tông C30).">
+              <div class="d-step-head"><span class="d-step-num">04</span><strong>Liên thông Khảo sát ↔ LAS-XD ↔ QA/QC</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Rõ người thực hiện, người soát xét và hạn chót từng bước xuyên suốt tới phát hành chứng thư.</small></div>
+            </button>
+            <p class="demo-hint">💡 Mẹo: Bấm trực tiếp vào khung màn hình hoặc nút <strong>Soi chi tiết</strong> để phóng to toàn màn hình siêu nét.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 · DEMO AUTO-ZOOM #2: AMIS QUY TRÌNH & WESIGN -->
+    <section id="uc-quy-trinh" class="board light" data-ch="c4">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="eb-n">12</span><span>Phần 03 · Demo tương tác 02</span><span class="eb-sep">›</span><span>AMIS Quy trình &amp; WeSign</span></p>
+        <h2 class="rv">Phê duyệt Tạm ứng, Mua sắm &amp; Hợp đồng — <span class="g">1 chạm không chờ bản giấy</span></h2>
+
+        <div class="demo-shell rv" data-demo="qt" data-lb-title="AMIS Quy trình &amp; WeSign — Đề nghị hiệu chuẩn thiết bị &amp; mua vật tư LAS-XD" data-overview="Giao diện AMIS Quy trình × WeSign chuẩn nghiệp vụ Kiểm định &amp; XD — AI AVA tóm tắt &amp; rẽ nhánh hạn mức tự động, nét 100% Vector.">
+          <div class="win-frame">
+            <div class="win-bar">
+              <span class="win-dots"><i></i><i></i><i></i></span>
+              <span class="win-url">🔒 amisapp.misa.vn/process · Phiếu MS-2026/148 · Hiệu chuẩn &amp; Vật tư LAS-XD</span>
+              <div class="win-actions">
+                <span class="win-live">Vector 4K</span>
+                <button class="win-zoom-btn" type="button">🔍 Soi chi tiết</button>
+              </div>
+            </div>
+            <div class="demo-viewport is-vector" title="Bấm để phóng to toàn màn hình siêu nét">
+              <div class="demo-cam">
+                <div class="amis-app">
+                  <div class="amis-hdr">
+                    <div class="amis-hdr-l">
+                      <img src="assets/icons/quytrinh.svg" alt="AMIS Quy trình">
+                      <b>Đề nghị hiệu chuẩn thiết bị siêu âm &amp; vật tư LAS-XD</b>
+                      <span class="amis-pill amber">Chờ Giám đốc duyệt</span>
+                    </div>
+                    <div class="qt-head-act" data-focus="qt-4">
+                      <span class="qt-btn-sec">Trả về</span>
+                      <span class="qt-btn-pri">✓ Duyệt &amp; Ký số WeSign</span>
+                    </div>
+                  </div>
+
+                  <div class="qt-body">
+                    <div class="qt-left">
+                      <div class="qt-ava" data-focus="qt-1">
+                        <div class="qt-ava-h">✨ AI MISA AVA · Tóm tắt hồ sơ trong 5 giây</div>
+                        <p>Ngày <strong>22/12/2026</strong>, <strong>Phòng LAS-XD</strong> lập đề nghị hiệu chuẩn máy siêu âm bê tông &amp; mua vật tư thử nghiệm Q1/2027 trị giá <strong>85.000.000 VNĐ</strong> (đã kèm đủ 3 báo giá NCC). <strong>Phòng Tài chính</strong> đã thẩm định đúng định mức ngân sách → hệ thống tự động rẽ nhánh trình <strong>Giám đốc</strong> phê duyệt &amp; ký số WeSign.</p>
+                      </div>
+
+                      <div class="qt-form" data-focus="qt-2">
+                        <label>Đơn vị đề xuất</label><div class="val">Phòng Thí nghiệm (LAS-XD)</div>
+                        <label>Hạng mục chi</label><div class="val">Hiệu chuẩn máy siêu âm bê tông &amp; vật tư thử mẫu Q1/2027</div>
+                        <label>Giá trị đề nghị</label><div class="val money">85.000.000 VNĐ <span class="amis-pill amber" style="margin-left:6px">Hạn mức &gt; 50 triệu</span></div>
+                        <label>Hạn thực hiện</label><div class="val">28/12/2026 · Gói Kiểm định Nhà máy A</div>
+                        <label>Chứng từ gốc</label>
+                        <div class="qt-files">
+                          <span class="qt-file">📄 03_Bao_Gia_NCC.pdf</span>
+                          <span class="qt-file">📄 To_Trinh_MS148.docx</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="qt-steps" data-focus="qt-3">
+                      <div class="qt-steps-h"><span>Các bước thực hiện</span><span style="color:var(--misa-blue)">Bước 4/5</span></div>
+                      <div class="qt-st done">
+                        <span class="qt-dot">✓</span>
+                        <div><b>1. Lập đề nghị &amp; đính 3 báo giá</b><small>Phòng LAS-XD · 22/12 08:15</small></div>
+                      </div>
+                      <div class="qt-st done">
+                        <span class="qt-dot">✓</span>
+                        <div><b>2. Thẩm định định mức ngân sách</b><small>Phòng Tài chính · 22/12 09:02</small></div>
+                      </div>
+                      <div class="qt-st done">
+                        <span class="qt-dot">✓</span>
+                        <div><b>3. Rẽ nhánh tự động (&gt; 50 triệu)</b><small>Hệ thống AMIS · 22/12 09:02</small></div>
+                      </div>
+                      <div class="qt-st now">
+                        <span class="qt-dot">4</span>
+                        <div><b>4. Phê duyệt &amp; Ký số WeSign</b><small>Giám đốc · 1 chạm trên mobile</small></div>
+                      </div>
+                      <div class="qt-st wait">
+                        <span class="qt-dot">5</span>
+                        <div><b>5. Kế toán chi tiền &amp; lưu sổ</b><small>Phòng Tài chính · Tự động sau ký</small></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <button class="hs-pin" type="button" data-step="0" style="left:31%;top:23%;" aria-label="Điểm 1">1</button>
+                  <button class="hs-pin" type="button" data-step="1" style="left:31%;top:62%;" aria-label="Điểm 2">2</button>
+                  <button class="hs-pin" type="button" data-step="2" style="left:82%;top:45%;" aria-label="Điểm 3">3</button>
+                  <button class="hs-pin" type="button" data-step="3" style="left:84%;top:5.5%;" aria-label="Điểm 4">4</button>
+                </div>
+              </div>
+            </div>
+            <div class="demo-caption"><b>Toàn cảnh</b><span>Đang khởi chạy mô phỏng...</span></div>
+          </div>
+
+          <div class="demo-panel">
+            <div class="demo-ctrl"><span>4 điểm phê duyệt</span><button class="demo-reset" type="button">Toàn cảnh</button></div>
+            <button class="d-step" type="button" data-target="qt-1" data-note="AI MISA AVA tự động tóm tắt ai đề nghị, số tiền 85 triệu, đủ 3 báo giá và kết quả thẩm định Tài chính — Giám đốc đọc 5 giây là nắm trọn hồ sơ.">
+              <div class="d-step-head"><span class="d-step-num">01</span><strong>AI AVA tóm tắt hồ sơ trong 5 giây</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Không phải lội hàng chục tin nhắn Zalo hay mở từng file đính kèm — AI tóm tắt ngay số tiền, mục đích &amp; cấp đã duyệt.</small></div>
+            </button>
+            <button class="d-step" type="button" data-target="qt-2" data-note="Biểu mẫu chuẩn bắt buộc đủ hạng mục, số tiền, gói thầu liên quan và đính kèm đủ 3 báo giá NCC trước khi gửi duyệt.">
+              <div class="d-step-head"><span class="d-step-num">02</span><strong>Biểu mẫu &amp; chứng từ chuẩn hóa 100%</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Kiểm soát chặt định mức chi tiêu và hồ sơ đầu vào — chấm dứt cảnh chụp ảnh phiếu giấy mờ qua Zalo.</small></div>
+            </button>
+            <button class="d-step" type="button" data-target="qt-3" data-note="Hệ thống tự động rẽ nhánh theo giá trị (&gt; 50 triệu trình Giám đốc) và lưu vết minh bạch 5 bước tới từng phút.">
+              <div class="d-step-head"><span class="d-step-num">03</span><strong>Rẽ nhánh hạn mức &amp; lưu vết từng phút</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Biết ngay hồ sơ đang dừng ở bộ phận nào, đúng thẩm quyền phê duyệt theo quy chế tài chính doanh nghiệp.</small></div>
+            </button>
+            <button class="d-step" type="button" data-target="qt-4" data-note="Ban lãnh đạo đi công tác vẫn duyệt &amp; ký số WeSign hợp pháp 1 chạm trên điện thoại — rút thời gian duyệt từ 3 ngày xuống &lt; 2 giờ.">
+              <div class="d-step-head"><span class="d-step-num">04</span><strong>Duyệt &amp; ký số WeSign 1 chạm mọi nơi</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Chứng từ ký số có giá trị pháp lý ngay lập tức, kế toán nhận lệnh chi tiền không phải chờ bản giấy.</small></div>
+            </button>
+            <p class="demo-hint">💡 Mẹo: Bấm trực tiếp vào khung màn hình hoặc nút <strong>Soi chi tiết</strong> để phóng to toàn màn hình siêu nét.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12 · DEMO AUTO-ZOOM #3: AMIS VĂN THƯ (VP CHÍNH ↔ PHÒNG LAS-XD) -->
+    <section id="uc-van-thu" class="board dark" data-ch="c4">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="eb-n">13</span><span>Phần 03 · Demo tương tác 03</span><span class="eb-sep">›</span><span>AMIS Văn thư</span></p>
+        <h2 class="rv">Công văn đi/đến liền mạch giữa <span class="g">VP Chính ↔ Phòng LAS-XD</span></h2>
+
+        <div class="demo-shell rv" data-demo="vt" data-lb-title="AMIS Văn thư — Sổ Công văn đến điện tử VP Chính ↔ Phòng LAS-XD" data-overview="Giao diện AMIS Văn thư chuẩn nghiệp vụ Kiểm định &amp; XD: tiếp nhận, bút phê và luân chuyển công văn giữa VP Chính và Phòng LAS-XD.">
+          <div class="win-frame">
+            <div class="win-bar">
+              <span class="win-dots"><i></i><i></i><i></i></span>
+              <span class="win-url">🔒 amisapp.misa.vn/dispatch · Sổ Công văn đến điện tử 2026</span>
+              <div class="win-actions">
+                <span class="win-live">Vector 4K</span>
+                <button class="win-zoom-btn" type="button">🔍 Soi chi tiết</button>
+              </div>
+            </div>
+            <div class="demo-viewport is-vector" title="Bấm để phóng to toàn màn hình siêu nét">
+              <div class="demo-cam">
+                <div class="amis-app">
+                  <div class="amis-hdr">
+                    <div class="amis-hdr-l">
+                      <img src="assets/icons/vanthu.svg" alt="AMIS Văn thư">
+                      <b>AMIS Văn thư · Sổ Công văn đến 2026</b>
+                      <span class="amis-pill blue">Số đến: CV-2026/112</span>
+                    </div>
+                    <span class="amis-pill red">Hạn phúc đáp: Trong 3 ngày</span>
+                  </div>
+
+                  <div class="vt-body">
+                    <div class="vt-card" data-focus="vt-1">
+                      <div class="vt-doc-h">
+                        <b>Công văn số 112/SXD-QLCL</b>
+                        <span class="amis-pill green">Đã đóng dấu đến</span>
+                      </div>
+                      <div class="vt-kv">
+                        <span>Cơ quan gửi</span><strong>Sở Xây dựng — Phòng Quản lý Chất lượng</strong>
+                        <span>Trích yếu</span><strong>V/v bổ sung hồ sơ năng lực &amp; kết quả thí nghiệm đối chứng kết cấu thép</strong>
+                        <span>Nơi tiếp nhận</span><strong>Phòng Hành chính (VP Chính) · 09:05</strong>
+                        <span>Mức độ khẩn</span><strong style="color:#dc2626">Khẩn · Cần phúc đáp trong 3 ngày</strong>
+                        <span>Tệp văn bản</span><strong><span class="qt-file">📄 CV112_SXD_QLCL.pdf (1,4 MB)</span></strong>
+                      </div>
+                    </div>
+
+                    <div class="vt-right">
+                      <div class="vt-butphe" data-focus="vt-2">
+                        <b>✍ Bút phê của Ban Giám đốc</b>
+                        <p>“Giao TT Kiểm định chủ trì phối hợp Phòng LAS-XD &amp; QA/QC rà soát số liệu thí nghiệm đối chứng, dự thảo công văn phúc đáp trình ký trong 3 ngày.”</p>
+                        <small>Chỉ đạo từ xa trên mobile · lúc 09:22</small>
+                      </div>
+
+                      <div class="vt-route" data-focus="vt-3">
+                        <b>Phân luồng xử lý tức thì (VP ↔ LAS-XD)</b>
+                        <div class="vt-route-row"><span><strong>TT Kiểm định</strong> (VP Chính)</span><span class="amis-pill blue">Chủ trì dự thảo</span></div>
+                        <div class="vt-route-row"><span><strong>Phòng LAS-XD</strong> (Phòng Thí nghiệm)</span><span class="amis-pill amber">Phối hợp số liệu</span></div>
+                      </div>
+
+                      <div class="vt-archive" data-focus="vt-4">
+                        <b>✓ Liên kết hồ sơ &amp; Tra cứu trong 5 giây</b>
+                        <span>CV đến #112 → Việc liên phòng → Dự thảo → CV đi phúc đáp (đủ 100% hồ sơ thanh tra/kiểm toán).</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <button class="hs-pin" type="button" data-step="0" style="left:28%;top:46%;" aria-label="Điểm 1">1</button>
+                  <button class="hs-pin" type="button" data-step="1" style="left:76%;top:28%;" aria-label="Điểm 2">2</button>
+                  <button class="hs-pin" type="button" data-step="2" style="left:76%;top:62%;" aria-label="Điểm 3">3</button>
+                  <button class="hs-pin" type="button" data-step="3" style="left:76%;top:86%;" aria-label="Điểm 4">4</button>
+                </div>
+              </div>
+            </div>
+            <div class="demo-caption"><b>Toàn cảnh</b><span>Đang khởi chạy mô phỏng...</span></div>
+          </div>
+
+          <div class="demo-panel">
+            <div class="demo-ctrl"><span>4 bước công văn</span><button class="demo-reset" type="button">Toàn cảnh</button></div>
+            <button class="d-step" type="button" data-target="vt-1" data-note="Phòng Hành chính scan &amp; vào sổ công văn đến trong 1 phút, tự động đánh số đến và gửi thông báo tới Ban Giám đốc.">
+              <div class="d-step-head"><span class="d-step-num">01</span><strong>Vào sổ công văn đến điện tử</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Không còn thất lạc giấy tờ giữa VP Chính và Phòng LAS-XD — tự động đánh số đến &amp; lưu file scan.</small></div>
+            </button>
+            <button class="d-step" type="button" data-target="vt-2" data-note="Giám đốc ghi bút phê trực tiếp trên điện thoại dù đang ở văn phòng khác hay đi công tác.">
+              <div class="d-step-head"><span class="d-step-num">02</span><strong>Trình Giám đốc bút phê từ xa</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Lưu trọn lịch sử chỉ đạo rõ ràng từng dòng, không cần gọi điện dặn miệng dễ sót ý.</small></div>
+            </button>
+            <button class="d-step" type="button" data-target="vt-3" data-note="Tự động chuyển công văn kèm hạn phúc đáp tới đúng Ban chuyên môn xử lý ở cả 2 văn phòng.">
+              <div class="d-step-head"><span class="d-step-num">03</span><strong>Phân luồng &amp; nhắc hạn phúc đáp</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Cảnh báo tự động trước hạn để không bao giờ trễ hạn phúc đáp cơ quan Nhà nước.</small></div>
+            </button>
+            <button class="d-step" type="button" data-target="vt-4" data-note="Tìm lại bất kỳ công văn nào của Sở Xây dựng hay Chủ đầu tư trong 5 giây theo số hiệu, trích yếu hoặc gói thầu.">
+              <div class="d-step-head"><span class="d-step-num">04</span><strong>Tra cứu toàn bộ hồ sơ trong 5 giây</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Liên kết chặt chẽ Công văn đến ↔ Dự thảo ↔ Văn bản đi trả lời — kiểm toán mở ra đủ 100%.</small></div>
+            </button>
+            <p class="demo-hint">💡 Mẹo: Bấm trực tiếp vào khung màn hình hoặc nút <strong>Soi chi tiết</strong> để phóng to toàn màn hình siêu nét.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13 · TRỢ LÝ AI MISA AVA (BEFORE vs. AFTER + TYPING EFFECT) -->
+    <section id="ai-ava" class="board dark" data-ch="c5">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="eb-n">14</span><span>Phần 04 · Trợ lý AI MISA AVA</span><span class="eb-sep">›</span><span>AI cần dữ liệu thật</span></p>
+        <h2 class="rv">AI làm phần tổng hợp, <span class="g">Ban lãnh đạo giữ quyền quyết định</span></h2>
+        <p class="lead rv">Khi dữ liệu đa gói thầu, phê duyệt và công văn nằm tập trung trên MISA AMIS, Trợ lý AI <strong>MISA AVA</strong> trở thành thư ký số 24/7 của Giám đốc. Bấm 4 tình huống thật bên dưới:</p>
+
+        <div class="ai-tabs rv" id="aiTabs">
+          <button class="ai-tab on" type="button">1. Hỏi tiến độ khi đi công tác</button>
+          <button class="ai-tab" type="button">2. Tóm tắt công văn trước bút phê</button>
+          <button class="ai-tab" type="button">3. Gợi ý tách việc dự án mới</button>
+          <button class="ai-tab" type="button">4. Báo cáo giao ban thứ Hai</button>
+        </div>
+
+        <div class="ai-prompt-bar rv">
+          <b>Giám đốc hỏi</b>
+          <span id="aiQuestion">Đang tải tình huống...</span>
+        </div>
+
+        <div class="ai-compare rv">
+          <div class="ai-panel before">
+            <div class="ai-panel-h">
+              <div><strong>AI khi dữ liệu rời rạc</strong><small>Zalo &amp; Excel thủ công</small></div>
+              <span class="ai-tag-bad">Mù dữ liệu</span>
+            </div>
+            <div class="ai-before-body" id="aiBefore"></div>
+          </div>
+
+          <div class="ai-panel after">
+            <div class="ai-panel-h">
+              <div class="ai-ava-id">
+                <img src="assets/images/misa-ava.png" alt="Trợ lý AI MISA AVA">
+                <div><strong>Trợ lý AI MISA AVA</strong><small>Truy xuất dữ liệu thật MISA AMIS trong 3 giây</small></div>
+              </div>
+              <span class="ai-tag-ok">⚡ Dữ liệu sạch 100%</span>
+            </div>
+            <div class="ai-after-body" id="aiAfter"></div>
+          </div>
+        </div>
+
+        <div class="ai-pillars rv">
+          <article class="ai-pillar">
+            <h3>Dữ liệu sạch → AI mới giỏi</h3>
+            <p>Nếu công việc vẫn trôi trên Zalo/Excel, không một AI nào đọc được. Đưa toàn bộ gói thầu lên MISA AMIS là nền móng để khai thác AI thực chất.</p>
+          </article>
+          <article class="ai-pillar">
+            <h3>Phân quyền bảo mật tuyệt đối</h3>
+            <p>MISA AVA chỉ truy xuất đúng phạm vi quyền của người hỏi — nhân sự không thể xem thông tin tài chính hay hợp đồng mật của Ban Giám đốc.</p>
+          </article>
+          <article class="ai-pillar">
+            <h3>Lộ trình AI 2026 → 2028</h3>
+            <p>2026: Tra cứu tiến độ, tóm tắt công văn &amp; đề xuất → 2027–2028: Mở rộng phân tích chi phí dự án và dự báo dòng tiền khi nối Kế toán &amp; HRM.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14 · SO SÁNH MISA AMIS vs. BASE.VN -->
+    <section id="so-sanh-base" class="board white" data-ch="c5">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="eb-n">15</span><span>Phần 04 · Đối chiếu giải pháp</span><span class="eb-sep">›</span><span>MISA AMIS vs. Base.vn</span></p>
+        <h2 class="rv">So sánh MISA AMIS và Base.vn trên <span class="g">bài toán Tư vấn Kiểm định &amp; XD</span></h2>
+        <p class="lead rv">Cả hai đều là nền tảng uy tín tại Việt Nam. Đối chiếu khách quan 5 tiêu chí cốt lõi giúp Ban Lãnh đạo Doanh nghiệp chọn đúng nền tảng phù hợp đặc thù Kiểm định – Thí nghiệm – Xây dựng:</p>
+
+        <div class="exec-table-wrap rv">
+          <table class="exec-table">
+            <thead>
+              <tr>
+                <th style="width:22%">Tiêu chí đánh giá</th>
+                <th class="misa-col" style="width:39%">MISA AMIS (Văn phòng số + Văn thư)</th>
+                <th style="width:39%">Base.vn (Work / Workflow)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Quản lý Công văn đến – đi (Văn thư)</strong></td>
+                <td><span class="tag-sol">Có phân hệ chuyên biệt</span><br><strong>AMIS Văn thư</strong> thiết kế đúng chuẩn sổ công văn đến/đi, bút phê lãnh đạo, lưu trữ hồ sơ cơ quan Nhà nước (Sở Xây dựng, Cục Giám định, Chủ đầu tư).</td>
+                <td>Không có phân hệ Văn thư chuyên sâu theo chuẩn hành chính Việt Nam; thường phải cấu hình vòng qua Base Request/Office.</td>
+              </tr>
+              <tr>
+                <td><strong>Ký số điện tử hợp pháp</strong></td>
+                <td><span class="tag-sol">Tích hợp sẵn trong gói</span><br><strong>AMIS WeSign</strong> đi kèm sẵn 100 tài liệu điện tử, ký trực tiếp ngay trên luồng duyệt đề xuất &amp; hợp đồng.</td>
+                <td>Cần mua/tích hợp thêm dịch vụ ký số bên thứ ba hoặc gói mở rộng riêng.</td>
+              </tr>
+              <tr>
+                <td><strong>Mở rộng Kế toán – Tài chính – Nhân sự</strong></td>
+                <td><span class="tag-sol">Hợp nhất 1 nhà cung cấp</span><br>Nối liền mạch sang <strong>AMIS Kế toán, Hóa đơn điện tử, AMIS HRM</strong> (chấm công, lương, BHXH) trên duy nhất 1 tài khoản.</td>
+                <td>Mạnh về công việc/quy trình nhưng <strong>không có phần mềm Kế toán/Thuế/HĐĐT lõi</strong> — mở rộng vẫn phải tích hợp phần mềm kế toán bên ngoài.</td>
+              </tr>
+              <tr>
+                <td><strong>Trợ lý AI &amp; Kiểm soát Mobile</strong></td>
+                <td>Trợ lý <strong>MISA AVA</strong> tích hợp trực tiếp trong bộ ứng dụng AMIS: tra cứu tiến độ, tóm tắt văn bản và tạo kế hoạch ngay trên điện thoại.</td>
+                <td>Có định hướng Base AI / Agentic Workflow mạnh về tự động hóa bước quy trình, chi phí gói AI &amp; triển khai thường ở phân khúc cao hơn.</td>
+              </tr>
+              <tr class="hi">
+                <td><strong>Chi phí đầu tư &amp; Đào tạo 1-1</strong></td>
+                <td><strong>Tối ưu &amp; minh bạch (Không VAT):</strong> Tính linh hoạt theo quy mô người dùng thực tế, có chính sách ưu đãi gói nhiều năm và kèm <strong>chuyên viên MISA đào tạo 1-1 trực tiếp</strong>.</td>
+                <td>Chi phí bản quyền theo đầu người dùng + phí triển khai/tư vấn cho quy mô doanh nghiệp vừa thường cao hơn đáng kể ở năm đầu tiên.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="verdict-bar rv">
+          <strong>Góc nhìn chốt chọn cho DN Tư vấn Kiểm định &amp; XD:</strong> Nếu chỉ cần công cụ giao việc thuần túy, nhiều nền tảng đều làm được. Nhưng với bài toán đặc thù <strong>sổ công văn Sở ban ngành + ký số WeSign + lộ trình nối thẳng Kế toán &amp; HRM</strong> trong 2–3 năm tới, <strong>MISA AMIS</strong> giúp Doanh nghiệp đi 1 lần là chuẩn bền vững 5–10 năm mà không tốn chi phí đập đi làm lại.
+        </div>
+      </div>
+    </section>
+
+    <!-- 15 · LỘ TRÌNH 05 BƯỚC TRIỂN KHAI 30 NGÀY (CAROUSEL) -->
+    <section id="trien-khai" class="board light" data-ch="c6">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="eb-n">16</span><span>Phần 05 · Lộ trình triển khai</span><span class="eb-sep">›</span><span>30 ngày Go-live</span></p>
+        <h2 class="rv">05 bước đưa hệ thống vận hành thật <span class="g">trong 30 ngày</span></h2>
+        <p class="lead rv">Giải quyết triệt để nỗi lo <em>“mua về nhân viên ngại dùng, lại quay về Zalo”</em> bằng mô hình <strong>10 Quản lý nòng cốt (Pioneer)</strong> + <strong>03 ngày đào tạo 1-1 trực tiếp</strong>.</p>
+
+        <div class="rm-controls rv">
+          <div class="rm-steps-nav">
+            <button class="rm-pill on" type="button">Bước 1 · Tuần 1</button>
+            <button class="rm-pill" type="button">Bước 2 · Tuần 2</button>
+            <button class="rm-pill" type="button">Bước 3 · Ngày ĐT 1</button>
+            <button class="rm-pill" type="button">Bước 4 · Ngày ĐT 2–3</button>
+            <button class="rm-pill" type="button">Bước 5 · Tuần 4</button>
+          </div>
+          <div class="rm-arrows">
+            <button class="rm-arr" id="rmPrev" type="button" aria-label="Bước trước">‹</button>
+            <button class="rm-arr" id="rmNext" type="button" aria-label="Bước tiếp">›</button>
+          </div>
+        </div>
+
+        <div class="rm-track rv">
+          <article class="rm-card on">
+            <span class="rm-wk">Bước 01 · Tuần 1</span>
+            <h3>Kick-off &amp; Dựng khung gói thầu</h3>
+            <p>Khởi tạo cơ cấu 8 bộ phận, phân quyền VP Chính ↔ Phòng LAS-XD, dựng sẵn không gian gói thầu kiểm định/TVGS/XD và sổ công văn mẫu.</p>
+            <span class="rm-out">✓ Sẵn sàng không gian vận hành thật</span>
+          </article>
+          <article class="rm-card">
+            <span class="rm-wk">Bước 02 · Tuần 2</span>
+            <h3>Số hóa 3 luồng phê duyệt lõi</h3>
+            <p>Cấu hình hoàn chỉnh Tạm ứng/Thanh toán, Mua sắm vật tư rẽ nhánh hạn mức (&gt; 50tr), Duyệt báo giá/HĐ và ký số WeSign cho BGĐ.</p>
+            <span class="rm-out">✓ 100% đúng quy chế tài chính</span>
+          </article>
+          <article class="rm-card">
+            <span class="rm-wk">Bước 03 · Đào tạo Ngày 1</span>
+            <h3>BGĐ &amp; 10 Pioneer nòng cốt</h3>
+            <p>Chuyên viên MISA đào tạo 1-1 trực tiếp cho Ban Giám đốc và 10 Quản lý giao việc: giao việc cha–con, duyệt mobile &amp; đọc Dashboard.</p>
+            <span class="rm-out">✓ 100% Quản lý làm chủ hệ thống</span>
+          </article>
+          <article class="rm-card">
+            <span class="rm-wk">Bước 04 · Đào tạo Ngày 2–3</span>
+            <h3>8 Bộ phận chạy trên việc thật</h3>
+            <p>Ngày 2: 8 Phòng/Trung tâm thực hành trên gói thầu đang chạy. Ngày 3: Phòng Hành chính &amp; Tài chính chạy thật Văn thư và Quy trình.</p>
+            <span class="rm-out">✓ Nhân sự thao tác mượt trong ngày</span>
+          </article>
+          <article class="rm-card">
+            <span class="rm-wk">Bước 05 · Tuần 4</span>
+            <h3>Go-live &amp; Quy ước “Ngưng Zalo”</h3>
+            <p>Chính thức vận hành toàn công ty 60–65 NS: việc không tạo trên AMIS = chưa giao; đề xuất không chạy AMIS = chưa duyệt. CSKH hỗ trợ trong ngày.</p>
+            <span class="rm-out">✓ Go-live 100% sau 30 ngày</span>
+          </article>
+        </div>
+
+        <div class="rm-prog-bar rv"><div class="rm-prog-fill" id="rmProgFill"></div></div>
+      </div>
+    </section>
+
+    <!-- 16 · BAN TRIỂN KHAI DỰ ÁN 2 PHÍA -->
+    <section id="ban-trien-khai" class="board white" data-ch="c6">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="eb-n">17</span><span>Phần 05 · Tổ chức dự án</span><span class="eb-sep">›</span><span>Ban triển khai 2 bên</span></p>
+        <h2 class="rv">Ban triển khai dự án: <span class="g">MISA AMIS × Quý Doanh nghiệp</span></h2>
+        <p class="lead rv">Phân vai rõ ràng ngay từ ngày đầu để dự án về đích đúng hẹn 30 ngày — MISA chịu trách nhiệm kỹ thuật &amp; đào tạo, Doanh nghiệp chốt quy ước vận hành.</p>
+
+        <div class="team-grid rv">
+          <div class="team-col misa">
+            <div class="team-head">
+              <img src="assets/logos/misa-color.webp" alt="MISA AMIS">
+              <span>Đội ngũ đồng hành MISA</span>
+            </div>
+            <img class="team-photo" src="assets/images/misa-team.webp" alt="Đội ngũ triển khai MISA AMIS">
+            <div class="team-role">
+              <b>Account Manager (AM) phụ trách tổng thể</b>
+              <span>Điều phối tiến độ dự án, đảm bảo quyền lợi gói bản quyền và lộ trình mở rộng Giai đoạn 2.</span>
+            </div>
+            <div class="team-role">
+              <b>Chuyên viên đào tạo 1-1 trực tiếp (03 ngày)</b>
+              <span>Đến làm việc trực tiếp cùng Ban Lãnh đạo &amp; 8 bộ phận trên đúng dữ liệu gói thầu kiểm định/XD thực tế của Doanh nghiệp.</span>
+            </div>
+            <div class="team-role">
+              <b>Nhân viên CSKH riêng suốt vòng đời sử dụng</b>
+              <span>Hỗ trợ xử lý vướng mắc trong ngày qua nhóm hỗ trợ chuyên biệt cho Quý Doanh nghiệp.</span>
+            </div>
+          </div>
+
+          <div class="team-col client">
+            <div class="team-head">
+              <strong style="font-family:var(--f-head);font-size:15px;color:#0f172a">Ban dự án Quý Doanh nghiệp</strong>
+              <span>Đồng hành Go-live</span>
+            </div>
+            <div class="team-role">
+              <b>Ban Giám đốc (Nhà bảo trợ dự án)</b>
+              <span>Ban hành quy ước “Ngưng giao việc &amp; duyệt chi qua Zalo”, trực tiếp duyệt phiếu &amp; xem Dashboard trên mobile để tạo gương cho toàn công ty.</span>
+            </div>
+            <div class="team-role">
+              <b>01 Đầu mối Phòng Hành chính / PM dự án</b>
+              <span>Tổng hợp danh sách nhân sự, cơ cấu VP Chính ↔ Phòng LAS-XD, điều phối lịch đào tạo 3 ngày và quản trị sổ công văn mẫu.</span>
+            </div>
+            <div class="team-role">
+              <b>10 Quản lý bộ phận (Nhóm Pioneer nòng cốt)</b>
+              <span>Trưởng/Phó các Phòng/TT Kiểm định tiên phong giao việc và đôn đốc nhân sự cập nhật tiến độ thực tế trên AMIS Công việc mỗi ngày.</span>
+            </div>
+            <div class="honest-bar" style="margin-top:auto">
+              <strong>Nguyên tắc thành công:</strong> 10 Quản lý dùng thật trong 7 ngày đầu → 60–65 nhân sự tự động đi vào nề nếp mà không cần thúc ép.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 17 · BẢN ĐỒ QUY TRÌNH CHUẨN NGÀNH TƯ VẤN KIỂM ĐỊNH & XD -->
+    <section id="danh-muc-qt" class="board light" data-ch="c6">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="eb-n">18</span><span>Phần 05 · Phạm vi nghiệp vụ</span><span class="eb-sep">›</span><span>Bản đồ quy trình chuẩn ngành</span></p>
+        <h2 class="rv">Phân lộ trình rõ ràng — <span class="g">Không bỏ sót nghiệp vụ Kiểm định &amp; XD</span></h2>
+        <p class="lead rv">Các nhóm quy trình đặc thù của Doanh nghiệp Tư vấn Kiểm định &amp; Xây dựng Công trình được ánh xạ minh bạch theo 2 giai đoạn để Ban Lãnh đạo dễ kiểm soát.</p>
+
+        <div class="filter-bar rv">
+          <div class="filter-btns">
+            <button class="f-btn on" type="button" data-proc-filter="all">Tất cả (8 nhóm bộ phận)</button>
+            <button class="f-btn" type="button" data-proc-filter="gd1">Giai đoạn 1 — Triển khai ngay</button>
+            <button class="f-btn" type="button" data-proc-filter="gd2">Giai đoạn 2 — Mở rộng liền mạch</button>
+          </div>
+          <span class="f-count" id="procCount">8/8 nhóm bộ phận · Chuẩn ngành</span>
+        </div>
+
+        <div class="exec-table-wrap rv">
+          <table class="exec-table" id="procTable">
+            <thead>
+              <tr>
+                <th style="width:22%">Bộ phận chủ trì</th>
+                <th style="width:45%">Nhóm quy trình / nghiệp vụ tiêu biểu ngành Kiểm định &amp; XD</th>
+                <th class="misa-col" style="width:20%">Phân hệ MISA AMIS</th>
+                <th class="ctr" style="width:13%">Giai đoạn</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-gd="gd1">
+                <td><strong>Toàn công ty &amp; BGĐ</strong></td>
+                <td>Giao việc đa gói thầu (Kiểm định, LAS-XD, TVGS, Thi công), kế hoạch tuần/tháng, Dashboard BGĐ, tờ trình xin ý kiến, lịch họp &amp; biên bản họp</td>
+                <td>AMIS Công việc, Quy trình, Phòng họp</td>
+                <td class="ctr"><span class="tag-sol">GĐ 1 (Ngay)</span></td>
+              </tr>
+              <tr data-gd="gd1">
+                <td><strong>Phòng Tài chính – Kế toán</strong></td>
+                <td>Đề xuất dự trù/tạm ứng đoàn khảo sát, đề nghị thanh toán hóa đơn thiết bị, hoàn ứng, tạm ứng/thanh toán &amp; quyết toán thầu phụ</td>
+                <td>AMIS Quy trình + WeSign</td>
+                <td class="ctr"><span class="tag-sol">GĐ 1 (Ngay)</span></td>
+              </tr>
+              <tr data-gd="gd1">
+                <td><strong>Phòng Hành chính – Văn thư</strong></td>
+                <td>Quản lý văn bản đến (Sở Xây dựng, Cục Giám định, Chủ đầu tư), phát hành công văn đi, chứng thư nội bộ, con dấu, điều phối xe công tác</td>
+                <td>AMIS Văn thư + AMIS Quy trình</td>
+                <td class="ctr"><span class="tag-sol">GĐ 1 (Ngay)</span></td>
+              </tr>
+              <tr data-gd="gd1">
+                <td><strong>TT Kiểm định &amp; TVGS</strong></td>
+                <td>Lập &amp; duyệt đề cương kiểm định, kế hoạch khảo sát hiện trường, nhật ký tư vấn giám sát, báo cáo đánh giá kết cấu &amp; hồ sơ hoàn công</td>
+                <td>AMIS Công việc + Quy trình + WeSign</td>
+                <td class="ctr"><span class="tag-sol">GĐ 1 (Ngay)</span></td>
+              </tr>
+              <tr data-gd="gd1">
+                <td><strong>Phòng LAS-XD &amp; QA/QC</strong></td>
+                <td>Tiếp nhận mẫu &amp; trả kết quả thí nghiệm, đề xuất hiệu chuẩn thiết bị/mua vật tư, soát xét chứng thư theo ISO/IEC 17025</td>
+                <td>AMIS Quy trình + AMIS Công việc</td>
+                <td class="ctr"><span class="tag-sol">GĐ 1 (Ngay)</span></td>
+              </tr>
+              <tr data-gd="gd2">
+                <td><strong>Hành chính – Nhân sự</strong></td>
+                <td>Hồ sơ nhân sự, theo dõi hạn chứng chỉ hành nghề kiểm định/TVGS, chấm công mobile hiện trường, tính lương, BHXH, thuế TNCN</td>
+                <td>Bộ giải pháp AMIS HRM</td>
+                <td class="ctr"><span class="tag-g2">GĐ 2 (Mở rộng)</span></td>
+              </tr>
+              <tr data-gd="gd2">
+                <td><strong>Kinh doanh – Đấu thầu</strong></td>
+                <td>Danh mục Chủ đầu tư/nhà thầu, quản lý hồ sơ dự thầu, tiến độ hợp đồng tư vấn/kiểm định &amp; lịch sử chăm sóc khách hàng</td>
+                <td>AMIS CRM</td>
+                <td class="ctr"><span class="tag-g2">GĐ 2 (Mở rộng)</span></td>
+              </tr>
+              <tr data-gd="gd2">
+                <td><strong>Tài chính &amp; Thiết bị (Chuyên sâu)</strong></td>
+                <td>Hạch toán doanh thu – chi phí theo từng gói thầu/hợp đồng, quản lý tài sản &amp; thiết bị thí nghiệm LAS-XD</td>
+                <td>AMIS Kế toán &amp; Tài sản</td>
+                <td class="ctr"><span class="tag-g2">GĐ 2 (Mở rộng)</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="note-box rv">
+          <strong>Ghi chú triển khai:</strong> Khi sử dụng trọn bộ Văn phòng số tích hợp <strong>AMIS Phòng họp</strong>, nghiệp vụ <em>Lịch họp giao ban tuần, đặt phòng họp &amp; chuyển biên bản họp thành đầu việc</em> sẽ được tự động hóa trọn vẹn ngay trong Giai đoạn 1.
+        </div>
+      </div>
+    </section>
+
+    <!-- 19 · TRANG CẢM ƠN & ĐỀ XUẤT BƯỚC TIẾP THEO -->
+    <section id="cam-on" class="board dark" data-ch="c7">
+      <div class="wrap fin-wrap">
+        <div class="fin-logos rv">
+          <img src="assets/logos/misa-white.webp" alt="MISA AMIS">
+        </div>
+
+        <p class="eyebrow rv" style="justify-content:center"><span class="eb-n">19</span><span>Đúc kết &amp; Đề xuất bước tiếp theo</span></p>
+        <h2 class="rv">30 ngày chuyển Doanh nghiệp từ <span class="g">Zalo rời rạc</span> sang <span class="g">Văn phòng số hợp nhất</span></h2>
+        <p class="lead rv" style="margin:0 auto 20px">Mọi đầu việc gói thầu kiểm định, LAS-XD &amp; thi công minh bạch trên 1 màn hình điện thoại Giám đốc · Phê duyệt tạm ứng, hiệu chuẩn thiết bị &amp; hợp đồng không chờ giấy · Công văn lưu vết tập trung.</p>
+
+        <div class="fin-steps rv">
+          <article class="fin-card">
+            <i>BƯỚC 01</i>
+            <h3>Demo 1-1 trên dữ liệu thật</h3>
+            <p>Chuyên viên tư vấn MISA khảo sát nhanh cơ cấu phòng ban &amp; quy trình đặc thù để thiết lập không gian dùng thử sát thực tế của Quý Doanh nghiệp.</p>
+          </article>
+          <article class="fin-card">
+            <i>BƯỚC 02</i>
+            <h3>Kick-off &amp; 3 ngày đào tạo</h3>
+            <p>Chuyên viên MISA làm việc trực tiếp cùng nhóm Quản lý nòng cốt &amp; 8 bộ phận trên đúng dữ liệu gói thầu kiểm định/XD thực tế.</p>
+          </article>
+          <article class="fin-card">
+            <i>BƯỚC 03</i>
+            <h3>Go-live &amp; Đồng hành</h3>
+            <p>Vận hành đồng bộ toàn công ty, có nhân viên CSKH riêng đồng hành suốt quá trình sử dụng và mở rộng Giai đoạn 2 (HRM, CRM, Kế toán).</p>
+          </article>
+        </div>
+
+        <div class="fin-cta rv">
+          <a class="btn-pri" href="#uc-cong-viec">Xem lại 3 Demo tương tác</a>
+          <a class="btn-sec" href="#bia">↑ Về Trang bìa đầu đề án</a>
+        </div>
+
+        <div class="fin-org rv">
+          <strong>CÔNG TY CỔ PHẦN MISA — VĂN PHÒNG ĐẠI DIỆN TP HÀ NỘI</strong>
+          <small>Tầng 9, tòa nhà Technosoft, phố Duy Tân, P. Dịch Vọng Hậu, Q. Cầu Giấy, Hà Nội · MST: 0101243150</small>
+          <p>Trân trọng cảm ơn Quý Ban Lãnh đạo đã dành thời gian xem Đề án!</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- POPUP CHI TIẾT CASE STUDY (TRANG 06) -->
+  <div id="casePopup" class="popup" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="popup-scrim"></div>
+    <div class="popup-box">
+      <button class="popup-close" type="button" aria-label="Đóng">×</button>
+      <span class="peer-tag p-tag"></span>
+      <h3 class="p-title"></h3>
+      <div class="popup-sec"><b>1. Điểm đau trước khi triển khai</b><p class="p-pain"></p></div>
+      <div class="popup-sec"><b>2. Giải pháp trên MISA AMIS</b><p class="p-sol"></p></div>
+      <div class="popup-sec"><b>3. Kết quả vận hành thực tế</b><p class="p-res"></p></div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX SOI CHI TIẾT GIAO DIỆN AMIS (TRANG 10–11) -->
+  <div id="demoLightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lb-bar">
+      <span id="lbTitle" class="lb-title">Soi chi tiết giao diện MISA AMIS</span>
+      <div class="lb-tools">
+        <button class="lb-btn on" type="button" data-lb-zoom="1">1× Vừa màn</button>
+        <button class="lb-btn" type="button" data-lb-zoom="1.5">1.5× Phóng to</button>
+        <button class="lb-btn" type="button" data-lb-zoom="2">2× Soi chi tiết</button>
+        <button class="lb-close" type="button" aria-label="Đóng">×</button>
+      </div>
+    </div>
+    <div class="lb-stage">
+      <img id="lbImg" src="" alt="Giao diện MISA AMIS toàn màn hình">
+    </div>
+  </div>
+
+  <script src="js/nav.js"></script>
+  <script src="js/sections.js"></script>
+  <script src="js/demos.js"></script>
+  <script src="js/closing.js"></script>
+  <script src="js/coach.js"></script>
+</body>
+</html>
